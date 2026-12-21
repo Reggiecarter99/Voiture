@@ -1362,8 +1362,8 @@
    "decote": 26,
    "revente": 23000,
    "publiee": "2026-11-19",
-   "vue_le": "2026-12-20",
-   "expiree_le": null,
+   "vue_le": "2026-12-21",
+   "expiree_le": "2026-12-21",
    "pourquoi": "Historique complet annoncé. Le style est plus sage que le reste.",
    "averifier": "",
    "lien": "https://uae.dubizzle.com/motors/used-cars/kia/optima/2026/11/19/kia-optima-2020-ex-gcc-specs-in-excellent--2-236---f5e9ad66958b46768dc07e359a785ecd/"
@@ -1407,11 +1407,15 @@
    "modele": "honda-accord",
    "nom": "Honda Accord Sport",
    "annee": 2019,
-   "prix": 39000,
+   "prix": 36000,
    "prix_hist": [
     [
      "2026-12-18",
      39000
+    ],
+    [
+     "2026-12-21",
+     36000
     ]
    ],
    "marche": 36528,
@@ -1421,10 +1425,10 @@
    "ville": "Ajman",
    "vendeur": "solide",
    "photos": "non vues",
-   "decote": 35,
+   "decote": 29,
    "revente": 25500,
    "publiee": "2026-12-06",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Premier propriétaire aux Émirats, inspection acceptée.",
    "averifier": "Deux portes repeintes, et le passé américain avec le VIN.",
@@ -1552,7 +1556,7 @@
    "decote": 34,
    "revente": 35500,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "V6 biturbo, sans accident, compte de 2013. La plus puissante des confortables, mais au-dessus de 50 000.",
    "averifier": "",
@@ -1645,7 +1649,7 @@
    "decote": 44,
    "revente": 25000,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Finition haute, compte de 2015. Le plus de voiture récente pour le prix.",
    "averifier": "",
@@ -1769,7 +1773,7 @@
    "decote": 42,
    "revente": 29500,
    "publiee": "2026-11-23",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Très peu roulé pour une 2024.",
    "averifier": "Compte créé en 2026.",
@@ -1831,7 +1835,7 @@
    "decote": 44,
    "revente": 30500,
    "publiee": "2026-11-24",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Première main, peinture d'origine, garantie annoncée jusqu'à 150 000 km. Au plafond, à négocier.",
    "averifier": "",
@@ -1845,7 +1849,7 @@
    "modele": "mitsubishi-eclipse-cross",
    "nom": "Mitsubishi Eclipse Cross GLS",
    "annee": 2023,
-   "prix": 53000,
+   "prix": 52000,
    "prix_hist": [
     [
      "2026-12-18",
@@ -1854,6 +1858,10 @@
     [
      "2026-12-18",
      53000
+    ],
+    [
+     "2026-12-21",
+     52000
     ]
    ],
    "marche": 53527,
@@ -1863,10 +1871,10 @@
    "ville": "Dubaï",
    "vendeur": "solide",
    "photos": "non vues",
-   "decote": 31,
+   "decote": 30,
    "revente": 36500,
    "publiee": "2026-12-04",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Première main, sans accident, historique Mitsubishi complet. Au plafond, à négocier.",
    "averifier": "",
@@ -1928,7 +1936,7 @@
    "decote": 34,
    "revente": 29500,
    "publiee": "2026-11-30",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Révisions faites à temps.",
    "averifier": "Deux annonces actives, compte de 2025.",
@@ -1959,8 +1967,8 @@
    "decote": 44,
    "revente": 25000,
    "publiee": "2026-11-19",
-   "vue_le": "2026-12-20",
-   "expiree_le": null,
+   "vue_le": "2026-12-21",
+   "expiree_le": "2026-12-21",
    "pourquoi": "Bien équipée, en ligne depuis un mois.",
    "averifier": "Compte créé en 2026.",
    "lien": "https://uae.dubizzle.com/motors/used-cars/haval/h6/2026/11/19/haval-h6-luxury-2023-gcc-specs-2-673---aa56f3a9cda84ab79aed1be4a0807d39/"
@@ -2021,7 +2029,7 @@
    "decote": 44,
    "revente": 30500,
    "publiee": "2026-12-16",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Roule sans borne, mais perd alors une partie de son intérêt.",
    "averifier": "",
@@ -2056,7 +2064,7 @@
    "decote": 39,
    "revente": 30500,
    "publiee": "2026-11-25",
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null,
    "pourquoi": "Un faux air de Wrangler, compte de 2018.",
    "averifier": "Kilométrage élevé pour une 2023.",
@@ -2152,7 +2160,7 @@
    "comparables": 8,
    "decote": 30,
    "revente": 33000,
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null
   },
   {
@@ -2524,8 +2532,8 @@
    "comparables": 6,
    "decote": 41,
    "revente": 22000,
-   "vue_le": "2026-12-20",
-   "expiree_le": null
+   "vue_le": "2026-12-21",
+   "expiree_le": "2026-12-21"
   },
   {
    "id": "ff3512956ba3460ab3ef63cac4a7623c",
@@ -2555,7 +2563,7 @@
    "comparables": 6,
    "decote": 37,
    "revente": 26500,
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null
   },
   {
@@ -2586,7 +2594,7 @@
    "comparables": 6,
    "decote": 27,
    "revente": 31500,
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null
   },
   {
@@ -2896,7 +2904,7 @@
    "comparables": 1,
    "decote": 34,
    "revente": 17500,
-   "vue_le": "2026-12-20",
+   "vue_le": "2026-12-21",
    "expiree_le": null
   },
   {
