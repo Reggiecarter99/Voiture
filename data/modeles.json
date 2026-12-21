@@ -1,0 +1,704 @@
+{
+ "alfa-romeo-giulia": {
+  "marque": "Alfa Romeo",
+  "modele": "Giulia Veloce",
+  "entretien": 6100,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Niveau BMW par hypothèse. Aucune mesure fiable sur les modèles 2018 : seules des enquêtes sur des Alfa plus récentes existent. Version sportive : + 15 %",
+  "verifie_le": "2026-12-18"
+ },
+ "alfa-romeo-stelvio": {
+  "marque": "Alfa Romeo",
+  "modele": "Stelvio",
+  "entretien": 5300,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Niveau BMW par hypothèse. Aucune mesure fiable sur les modèles 2018 : seules des enquêtes sur des Alfa plus récentes existent",
+  "verifie_le": "2026-12-18"
+ },
+ "audi-a3": {
+  "marque": "Audi",
+  "modele": "A3",
+  "entretien": 5400,
+  "solidite": 2.0,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "audi-a6": {
+  "marque": "Audi",
+  "modele": "A6",
+  "entretien": 5400,
+  "solidite": 2.0,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "baic-bj40": {
+  "marque": "BAIC",
+  "modele": "BJ40",
+  "entretien": 3500,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : milieu de la fourchette iCarTea 2026 pour les marques chinoises (2 000 à 5 000 AED). Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-18"
+ },
+ "bmw-serie-3": {
+  "marque": "BMW",
+  "modele": "Série 3",
+  "entretien": 5300,
+  "solidite": 2.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "bmw-x1": {
+  "marque": "BMW",
+  "modele": "X1",
+  "entretien": 5300,
+  "solidite": 2.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "bmw-x2": {
+  "marque": "BMW",
+  "modele": "X2",
+  "entretien": 5300,
+  "solidite": 2.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-21"
+ },
+ "byd-seal-05": {
+  "marque": "BYD",
+  "modele": "Seal 05 hybride rechargeable",
+  "entretien": 3500,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : milieu de la fourchette iCarTea 2026 pour les marques chinoises (2 000 à 5 000 AED). Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-18"
+ },
+ "chery-tiggo-7": {
+  "marque": "Chery",
+  "modele": "Tiggo 7",
+  "entretien": 3500,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : milieu de la fourchette iCarTea 2026 pour les marques chinoises (2 000 à 5 000 AED). Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-18"
+ },
+ "chevrolet-camaro": {
+  "marque": "Chevrolet",
+  "modele": "Camaro LT",
+  "entretien": 3600,
+  "solidite": 4.0,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "chevrolet-captiva": {
+  "marque": "Chevrolet",
+  "modele": "Captiva",
+  "entretien": 3500,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "C'est un Baojun 530 fabriqué en Chine : les chiffres américains de Chevrolet ne s'appliquent pas. Entretien : milieu de la fourchette iCarTea 2026 pour les marques chinoises. Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-19"
+ },
+ "dodge-challenger-rt": {
+  "marque": "Dodge",
+  "modele": "Challenger R/T",
+  "entretien": 4400,
+  "solidite": 3.4,
+  "confiance": "faible",
+  "note": "V8 : + 25 %",
+  "verifie_le": "2026-12-18"
+ },
+ "dodge-challenger-v6": {
+  "marque": "Dodge",
+  "modele": "Challenger V6",
+  "entretien": 3500,
+  "solidite": 3.4,
+  "confiance": "faible",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "dodge-charger-rt": {
+  "marque": "Dodge",
+  "modele": "Charger R/T",
+  "entretien": 4400,
+  "solidite": 3.4,
+  "confiance": "faible",
+  "note": "V8 : + 25 %",
+  "verifie_le": "2026-12-18"
+ },
+ "dodge-charger-v6": {
+  "marque": "Dodge",
+  "modele": "Charger V6",
+  "entretien": 3500,
+  "solidite": 3.4,
+  "confiance": "faible",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "fiat-124-spider": {
+  "marque": "Fiat",
+  "modele": "124 Spider Abarth",
+  "entretien": 3400,
+  "solidite": 3.2,
+  "confiance": "moyenne",
+  "note": "Version sportive : + 15 %. Construite par Mazda sur la base de la MX-5, avec un moteur Fiat 1.4 turbo. CarComplaints signale sur des 2018 une pompe à huile qui se désamorce après des semaines sans rouler",
+  "verifie_le": "2026-12-21"
+ },
+ "ford-mustang-ecoboost": {
+  "marque": "Ford",
+  "modele": "Mustang EcoBoost",
+  "entretien": 4300,
+  "solidite": 2.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "ford-mustang-gt": {
+  "marque": "Ford",
+  "modele": "Mustang GT",
+  "entretien": 5300,
+  "solidite": 2.9,
+  "confiance": "bonne",
+  "note": "V8 : + 25 %",
+  "verifie_le": "2026-12-18"
+ },
+ "gac-emkoo": {
+  "marque": "GAC",
+  "modele": "Emkoo",
+  "entretien": 3500,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : milieu de la fourchette iCarTea 2026 pour les marques chinoises (2 000 à 5 000 AED). Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-21"
+ },
+ "gac-empow": {
+  "marque": "GAC",
+  "modele": "Empow",
+  "entretien": 3500,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : milieu de la fourchette iCarTea 2026 pour les marques chinoises (2 000 à 5 000 AED). Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-18"
+ },
+ "geely-coolray": {
+  "marque": "Geely",
+  "modele": "Coolray",
+  "entretien": 2900,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : moyenne de ZigWheels (1 500 à 3 000 AED) et de la fourchette iCarTea. Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-18"
+ },
+ "geely-emgrand": {
+  "marque": "Geely",
+  "modele": "Emgrand",
+  "entretien": 2900,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : moyenne de ZigWheels (1 500 à 3 000 AED) et de la fourchette iCarTea. Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-21"
+ },
+ "genesis-g80": {
+  "marque": "Genesis",
+  "modele": "G80 Sport",
+  "entretien": 3300,
+  "solidite": 4.0,
+  "confiance": "moyenne",
+  "note": "V6 biturbo : + 15 %",
+  "verifie_le": "2026-12-18"
+ },
+ "haval-h6": {
+  "marque": "Haval",
+  "modele": "H6",
+  "entretien": 3200,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : milieu de la fourchette iCarTea 2026 (2 500 à 4 000 AED). Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-18"
+ },
+ "honda-accord": {
+  "marque": "Honda",
+  "modele": "Accord",
+  "entretien": 2400,
+  "solidite": 4.3,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "honda-civic": {
+  "marque": "Honda",
+  "modele": "Civic",
+  "entretien": 2400,
+  "solidite": 4.3,
+  "confiance": "bonne",
+  "note": "Climatisation : condenseur fragile sur les Civic 2016-2021, garantie portée à 10 ans par Honda aux États-Unis (bulletin 19-091)",
+  "verifie_le": "2026-12-19"
+ },
+ "honda-cr-v": {
+  "marque": "Honda",
+  "modele": "CR-V",
+  "entretien": 2400,
+  "solidite": 4.3,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-21"
+ },
+ "honda-hr-v": {
+  "marque": "Honda",
+  "modele": "HR-V",
+  "entretien": 2400,
+  "solidite": 4.3,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-21"
+ },
+ "hyundai-creta": {
+  "marque": "Hyundai",
+  "modele": "Creta",
+  "entretien": 2600,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-19"
+ },
+ "hyundai-kona": {
+  "marque": "Hyundai",
+  "modele": "Kona",
+  "entretien": 2600,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-21"
+ },
+ "hyundai-sonata-hybride": {
+  "marque": "Hyundai",
+  "modele": "Sonata hybride",
+  "entretien": 2600,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "hyundai-tucson": {
+  "marque": "Hyundai",
+  "modele": "Tucson",
+  "entretien": 2600,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "Rappel américain NHTSA 20V-543 sur les Tucson 2016-2021 : le module ABS peut provoquer un incendie. Sur une version américaine, vérifier par le VIN que la correction gratuite a été faite",
+  "verifie_le": "2026-12-21"
+ },
+ "infiniti-q50": {
+  "marque": "Infiniti",
+  "modele": "Q50 3.0T",
+  "entretien": 4000,
+  "solidite": 2.3,
+  "confiance": "moyenne",
+  "note": "V6 biturbo : + 15 %. Moins 1 point : turbos fragiles sur les 3.0T de 2016 à 2018, reconnus par Infiniti (bulletins et garantie étendue)",
+  "verifie_le": "2026-12-19"
+ },
+ "infiniti-qx30": {
+  "marque": "Infiniti",
+  "modele": "QX30",
+  "entretien": 4200,
+  "solidite": 3.0,
+  "confiance": "moyenne",
+  "note": "Base et mécanique de Mercedes GLA : moyenne des deux marques",
+  "verifie_le": "2026-12-18"
+ },
+ "infiniti-qx50": {
+  "marque": "Infiniti",
+  "modele": "QX50",
+  "entretien": 3500,
+  "solidite": 2.3,
+  "confiance": "moyenne",
+  "note": "Moins 1 point : rappel moteur NHTSA 25V-437 (paliers du 2.0 VC-Turbo) sur les QX50 2019-2022 vendus aux États-Unis",
+  "verifie_le": "2026-12-18"
+ },
+ "infiniti-qx70": {
+  "marque": "Infiniti",
+  "modele": "QX70",
+  "entretien": 3500,
+  "solidite": 3.3,
+  "confiance": "moyenne",
+  "note": "V6 atmosphérique",
+  "verifie_le": "2026-12-18"
+ },
+ "jaguar-e-pace": {
+  "marque": "Jaguar",
+  "modele": "E-Pace",
+  "entretien": 6200,
+  "solidite": 1.5,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "jeep-cherokee": {
+  "marque": "Jeep",
+  "modele": "Cherokee",
+  "entretien": 3500,
+  "solidite": 2.9,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "jeep-grand-cherokee": {
+  "marque": "Jeep",
+  "modele": "Grand Cherokee",
+  "entretien": 3500,
+  "solidite": 2.9,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "jeep-wrangler": {
+  "marque": "Jeep",
+  "modele": "Wrangler",
+  "entretien": 3500,
+  "solidite": 2.9,
+  "confiance": "moyenne",
+  "note": "V6 3.6 : le boîtier de filtre à huile en plastique peut fuir (700 à 1 100 $ aux États-Unis, plaintes CarComplaints et NHTSA). CarGurus place pourtant les dernières JK parmi les Wrangler les plus fiables",
+  "verifie_le": "2026-12-19"
+ },
+ "jetour-dashing": {
+  "marque": "Jetour",
+  "modele": "Dashing",
+  "entretien": 3700,
+  "solidite": null,
+  "confiance": "aucune",
+  "note": "Entretien : milieu de la fourchette des marques chinoises. Aucune mesure de fiabilité publiée",
+  "verifie_le": "2026-12-19"
+ },
+ "kia-k5": {
+  "marque": "Kia",
+  "modele": "K5",
+  "entretien": 2600,
+  "solidite": 3.2,
+  "confiance": "bonne",
+  "note": "Moins 1 point : Consumer Reports juge la K5 2023 américaine moins fiable que les voitures de son année. Le rappel de boîte 22V-760 ne vise que le 2.5 turbo, pas le 2.0 vendu ici",
+  "verifie_le": "2026-12-19"
+ },
+ "kia-optima": {
+  "marque": "Kia",
+  "modele": "Optima",
+  "entretien": 2600,
+  "solidite": 4.2,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "lexus-is": {
+  "marque": "Lexus",
+  "modele": "IS 350",
+  "entretien": 3000,
+  "solidite": 4.2,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-21"
+ },
+ "lincoln-mkc": {
+  "marque": "Lincoln",
+  "modele": "MKC",
+  "entretien": 4800,
+  "solidite": 2.9,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "lincoln-mkz": {
+  "marque": "Lincoln",
+  "modele": "MKZ",
+  "entretien": 4800,
+  "solidite": 2.9,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "mazda-6": {
+  "marque": "Mazda",
+  "modele": "6",
+  "entretien": 2500,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "mazda-cx-3": {
+  "marque": "Mazda",
+  "modele": "CX-3",
+  "entretien": 2500,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-19"
+ },
+ "mercedes-classe-a": {
+  "marque": "Mercedes",
+  "modele": "Classe A",
+  "entretien": 5000,
+  "solidite": 2.6,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "mercedes-classe-c": {
+  "marque": "Mercedes",
+  "modele": "Classe C",
+  "entretien": 5000,
+  "solidite": 2.6,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "mercedes-classe-e": {
+  "marque": "Mercedes",
+  "modele": "Classe E",
+  "entretien": 5000,
+  "solidite": 2.6,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "mercedes-gla": {
+  "marque": "Mercedes",
+  "modele": "GLA",
+  "entretien": 5000,
+  "solidite": 2.6,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "mg-gt": {
+  "marque": "MG",
+  "modele": "GT",
+  "entretien": 3000,
+  "solidite": 3.2,
+  "confiance": "moyenne",
+  "note": "Entretien : milieu des fourchettes YallaMotor et iCarTea 2026. What Car? 2026 mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-18"
+ },
+ "mg-hs": {
+  "marque": "MG",
+  "modele": "HS",
+  "entretien": 3000,
+  "solidite": 3.2,
+  "confiance": "moyenne",
+  "note": "Entretien : milieu des fourchettes YallaMotor et iCarTea 2026. What Car? 2026 mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-18"
+ },
+ "mini-cooper": {
+  "marque": "MINI",
+  "modele": "Cooper",
+  "entretien": 4700,
+  "solidite": 3.8,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-20"
+ },
+ "mini-cooper-s": {
+  "marque": "MINI",
+  "modele": "Cooper S",
+  "entretien": 5400,
+  "solidite": 3.8,
+  "confiance": "bonne",
+  "note": "Version sportive : + 15 %",
+  "verifie_le": "2026-12-18"
+ },
+ "mini-countryman": {
+  "marque": "MINI",
+  "modele": "Countryman Cooper S",
+  "entretien": 5400,
+  "solidite": 3.8,
+  "confiance": "bonne",
+  "note": "Version sportive : + 15 %",
+  "verifie_le": "2026-12-18"
+ },
+ "mini-jcw": {
+  "marque": "MINI",
+  "modele": "John Cooper Works",
+  "entretien": 5900,
+  "solidite": 3.8,
+  "confiance": "bonne",
+  "note": "Version la plus sportive : + 25 %",
+  "verifie_le": "2026-12-18"
+ },
+ "mitsubishi-eclipse-cross": {
+  "marque": "Mitsubishi",
+  "modele": "Eclipse Cross",
+  "entretien": 2900,
+  "solidite": 3.9,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "nissan-altima": {
+  "marque": "Nissan",
+  "modele": "Altima",
+  "entretien": 2800,
+  "solidite": 2.6,
+  "confiance": "bonne",
+  "note": "Moins 1 point : Consumer Reports juge l'Altima 2020 américaine moins fiable que les voitures de son année (6 rappels aux États-Unis)",
+  "verifie_le": "2026-12-20"
+ },
+ "nissan-maxima": {
+  "marque": "Nissan",
+  "modele": "Maxima",
+  "entretien": 2800,
+  "solidite": 3.6,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "peugeot-2008": {
+  "marque": "Peugeot",
+  "modele": "2008",
+  "entretien": 3700,
+  "solidite": 3.3,
+  "confiance": "moyenne",
+  "note": "Entretien estimé au niveau de Volkswagen, faute de chiffres publiés aux Émirats. What Car? 2026 mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-18"
+ },
+ "peugeot-3008": {
+  "marque": "Peugeot",
+  "modele": "3008",
+  "entretien": 3700,
+  "solidite": 3.3,
+  "confiance": "moyenne",
+  "note": "Entretien estimé au niveau de Volkswagen, faute de chiffres publiés aux Émirats. What Car? 2026 mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-18"
+ },
+ "peugeot-508": {
+  "marque": "Peugeot",
+  "modele": "508",
+  "entretien": 3700,
+  "solidite": 3.3,
+  "confiance": "moyenne",
+  "note": "Entretien estimé au niveau de Volkswagen, faute de chiffres publiés aux Émirats. What Car? 2026 mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-18"
+ },
+ "renault-koleos": {
+  "marque": "Renault",
+  "modele": "Koleos",
+  "entretien": 3300,
+  "solidite": 1.8,
+  "confiance": "faible",
+  "note": "Entretien estimé entre Nissan, qui fournit le moteur et la boîte, et Peugeot, faute de chiffres publiés aux Émirats. Moins 1 point : boîte CVT partagée avec le Nissan X-Trail 2.5, dont CarsGuide (Australie) fait le principal défaut de fiabilité",
+  "verifie_le": "2026-12-20"
+ },
+ "skoda-kamiq": {
+  "marque": "Skoda",
+  "modele": "Kamiq",
+  "entretien": 3500,
+  "solidite": 3.1,
+  "confiance": "moyenne",
+  "note": "Entretien estimé un peu sous Volkswagen. What Car? 2026 mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-18"
+ },
+ "skoda-scala": {
+  "marque": "Skoda",
+  "modele": "Scala",
+  "entretien": 3500,
+  "solidite": 3.1,
+  "confiance": "moyenne",
+  "note": "Entretien estimé un peu sous Volkswagen. What Car? 2026 mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-20"
+ },
+ "subaru-brz": {
+  "marque": "Subaru",
+  "modele": "BRZ",
+  "entretien": 3400,
+  "solidite": 4.1,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "subaru-forester": {
+  "marque": "Subaru",
+  "modele": "Forester",
+  "entretien": 3400,
+  "solidite": 4.1,
+  "confiance": "moyenne",
+  "note": "Le rappel moteur américain 19V-856 (valve PCV) ne vise que les Forester 2019",
+  "verifie_le": "2026-12-19"
+ },
+ "subaru-wrx": {
+  "marque": "Subaru",
+  "modele": "WRX",
+  "entretien": 3900,
+  "solidite": 4.1,
+  "confiance": "moyenne",
+  "note": "Version sportive : + 15 %",
+  "verifie_le": "2026-12-18"
+ },
+ "suzuki-fronx": {
+  "marque": "Suzuki",
+  "modele": "Fronx",
+  "entretien": 2000,
+  "solidite": 4.0,
+  "confiance": "moyenne",
+  "note": "Entretien : milieu de la fourchette YallaMotor (1 000 à 3 000 AED par an). What Car? 2026 place Suzuki première et mesure justement les voitures de moins de 5 ans",
+  "verifie_le": "2026-12-21"
+ },
+ "toyota-c-hr": {
+  "marque": "Toyota",
+  "modele": "C-HR",
+  "entretien": 2400,
+  "solidite": 4.0,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "toyota-raize": {
+  "marque": "Toyota",
+  "modele": "Raize",
+  "entretien": 2400,
+  "solidite": 4.0,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-20"
+ },
+ "toyota-rav4": {
+  "marque": "Toyota",
+  "modele": "RAV4",
+  "entretien": 2400,
+  "solidite": 4.0,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-19"
+ },
+ "volkswagen-golf-gti": {
+  "marque": "Volkswagen",
+  "modele": "Golf GTI",
+  "entretien": 4300,
+  "solidite": 2.2,
+  "confiance": "bonne",
+  "note": "Version sportive : + 15 %",
+  "verifie_le": "2026-12-18"
+ },
+ "volkswagen-t-roc": {
+  "marque": "Volkswagen",
+  "modele": "T-Roc",
+  "entretien": 3700,
+  "solidite": 2.2,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-18"
+ },
+ "volkswagen-teramont": {
+  "marque": "Volkswagen",
+  "modele": "Teramont",
+  "entretien": 3700,
+  "solidite": 2.2,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-19"
+ }
+}

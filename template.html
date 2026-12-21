@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Voitures de particuliers</title>
+<!--META-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<style>
+/*POLICES*/
+:root{color-scheme:light;--paper:#fff;--ink:#000;--text:#2b2b2b;--soft:#f1f1ef;--rule:#c9c9c9;--mark:#ffdf3d;--link:#0a3fb3;--dead:#6d6d6d;--alert:#b3261e}
+@supports (color:light-dark(red,blue)){:root{color-scheme:light dark;
+  --paper:light-dark(#fff,#161616);--ink:light-dark(#000,#fff);--text:light-dark(#2b2b2b,#d6d6d6);--soft:light-dark(#f1f1ef,#242424);
+  --rule:light-dark(#c9c9c9,#444);--link:light-dark(#0a3fb3,#9dbcff);--dead:light-dark(#6d6d6d,#9a9a9a);--alert:light-dark(#b3261e,#ff9a92)}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--text);font:400 16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.large{max-width:1240px;margin-inline:auto;padding-inline:max(16px,3vw)}
+h1,h2,h3,.chiffre{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;color:var(--ink);line-height:1.05;margin:0}
+a{color:var(--link)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+header{padding-top:26px;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:6px 32px}
+h1{font-size:clamp(34px,5vw,50px)}
+#resume{margin:0}
+
+/* Les dates, en plaques d'immatriculation */
+#dates{display:flex;gap:10px;overflow-x:auto;padding:18px 4px 12px;margin-inline:-4px;scrollbar-width:thin}
+.plaque{flex:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:4px 16px 4px 12px;border:3px solid var(--ink);border-radius:9px;background:none;color:var(--ink);cursor:pointer}
+.plaque small{font-size:14px;line-height:1.1;border-right:2px solid currentColor;padding-right:9px}
+.plaque .chiffre{font-size:29px;color:inherit}
+.plaque[aria-pressed=true]{background:var(--mark);color:#000;border-color:#000}
+
+#journal{margin:4px 0 18px;max-width:75ch}
+#journal b{color:var(--ink);font-weight:600}
+
+/* Filtres */
+#filtres{background:var(--soft);border-top:3px solid var(--ink)}
+#filtres .large{padding-block:10px 12px;display:grid;gap:8px}
+#cats{display:flex;gap:4px 30px;overflow-x:auto;scrollbar-width:none}
+#cats button{flex:none;display:flex;align-items:center;gap:9px;min-height:52px;padding:0;border:0;border-bottom:4px solid transparent;background:none;font-weight:600;font-size:18px;cursor:pointer}
+#cats button[aria-pressed=true]{border-color:var(--ink);color:var(--ink)}
+#cats svg{height:20px;width:auto;fill:currentColor;display:block}
+#cats small{font-weight:400;font-size:15px}
+.ligne{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px}
+#detail{display:contents}
+.champ{display:flex;align-items:center;gap:8px}
+select,input[type=search]{min-height:44px;font-size:16px;padding:0 12px;border:1.5px solid var(--ink);border-radius:6px;background:var(--paper)}
+input[type=search]{width:190px}
+input[type=range]{width:130px;height:44px;accent-color:var(--ink)}
+.case{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.case input{width:20px;height:20px;accent-color:var(--ink);margin:0}
+#ouvrir{display:none;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:6px;background:none;font-weight:600;cursor:pointer}
+
+/* La liste */
+.tete,.offre{display:grid;grid-template-columns:34px minmax(0,1fr) 132px 116px 112px 84px 138px;column-gap:20px}
+.tete{margin-top:14px;border-bottom:1.5px solid var(--ink);align-items:end}
+.tete button{min-height:48px;padding:0 0 6px;border:0;background:none;text-align:left;font-size:15px;line-height:1.2;cursor:pointer;display:flex;align-items:end;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.tete button[data-sens]{font-weight:600;color:var(--ink)}
+.tete button[data-sens="+"]::after{content:"▲";font-size:11px;margin-left:5px}
+.tete button[data-sens="-"]::after{content:"▼";font-size:11px;margin-left:5px}
+#liste{list-style:none;margin:0;padding:0}
+.offre{padding-block:18px;border-bottom:1px solid var(--rule)}
+.rang{font-size:22px;color:var(--dead);padding-top:2px}
+.offre h3{font-size:26px}
+.offre h3 a{color:var(--ink);text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-color:var(--rule)}
+.offre h3 a:hover{text-decoration-color:var(--ink)}
+.offre p{margin:5px 0 0;max-width:66ch}
+.faits,.verif b{font-weight:600;color:var(--ink)}
+.prix .chiffre{font-size:31px;white-space:nowrap}
+.mesure .chiffre{font-size:26px;white-space:nowrap;display:inline-block;padding-top:3px}
+.offre small{display:block;font-size:14.5px;line-height:1.3}
+.offre .prix small:first-of-type{display:inline}
+mark{background:var(--mark);color:#000;padding:0 .22em;margin-left:-.22em;border-radius:2px}
+.baisse{color:var(--alert);font-weight:600}
+.actions{display:grid;gap:8px;align-content:start}
+.bouton,.garder{display:grid;place-items:center;min-height:44px;border-radius:6px;font-weight:600;cursor:pointer;text-align:center;text-decoration:none}
+.bouton{background:var(--ink);color:var(--paper)}
+.garder{border:1.5px solid var(--ink);background:none}
+.garder[aria-pressed=true]{background:var(--mark);color:#000;border-color:#000}
+.finie,.finie .chiffre,.finie h3 a,.finie .faits,.finie .verif b{color:var(--dead)}
+.finie .bouton{background:none;color:inherit;border:1.5px solid}
+.finie .prix .chiffre{text-decoration:line-through;text-decoration-thickness:2px}
+.tampon{display:inline-block;margin-top:8px;padding:2px 10px;border:2px solid var(--alert);border-radius:4px;color:var(--alert);font-weight:600}
+#vide{padding:40px 0;margin:0;border-bottom:1px solid var(--rule)}
+#plus[hidden],#anciennes[hidden]{display:none}
+#plus,#anciennes{display:block;margin:22px auto 0;min-height:48px;padding:0 26px;border:1.5px solid var(--ink);border-radius:6px;background:none;font-weight:600;cursor:pointer}
+
+/* Bas de page */
+h2{font-size:30px}
+#ecartees{margin-top:44px}
+#ecartees ul{margin:12px 0 0;padding:0;list-style:none;columns:2;column-gap:44px}
+#ecartees li{margin-bottom:14px;break-inside:avoid}
+#ecartees b{display:block;color:var(--ink);font-weight:600}
+footer{margin-top:44px;background:var(--soft);border-top:3px solid var(--ink)}
+footer .large{padding-block:28px 52px}
+footer dl{margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px}
+footer dt{font-weight:600;color:var(--ink)}
+footer dd{margin:2px 0 0}
+
+@media (max-width:980px){
+  .tete,.rang{display:none}
+  .offre{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;padding-block:22px}
+  .id{grid-column:1/-1}
+  .id h3{font-size:28px}
+  .prix{grid-column:1/-1;order:-1}
+  .prix .chiffre{font-size:34px}
+  .mesure{border-top:1.5px solid var(--ink);padding-top:6px}
+  .mesure::before{content:attr(data-l);display:block;font-size:14.5px;line-height:1.2}
+  .mesure .chiffre{padding-top:5px}
+  .actions{grid-column:1/-1;grid-template-columns:2fr 1fr}
+  #ecartees ul{columns:1}
+}
+@media (max-width:700px){
+  #ouvrir{display:block}
+  #cats{gap:4px 22px}
+  .tri{flex:1}.tri span{display:none}.tri select{width:100%}
+  #detail{display:none;width:100%;gap:4px}
+  #detail.ouvert{display:grid}
+  #detail .champ{justify-content:space-between}
+  #detail input[type=search]{width:62%}
+}
+</style>
+</head>
+<body>
+<header class="large">
+  <h1>Voitures de particuliers</h1>
+  <p id="resume"></p>
+</header>
+<nav class="large"><div id="dates" role="group" aria-label="Choisir un jour"></div></nav>
+<div class="large"><p id="journal"></p></div>
+
+<section id="filtres" aria-label="Trier et filtrer"><div class="large">
+  <div id="cats" role="group" aria-label="Catégorie"></div>
+  <div class="ligne">
+    <label class="champ tri" for="tri"><span>Trier par</span>
+      <select id="tri" aria-label="Trier par">
+        <option value="rang+">Classement du jour</option>
+        <option value="ecart+">Meilleur prix face au marché</option>
+        <option value="prix+">Prix le plus bas</option>
+        <option value="prix-">Prix le plus haut</option>
+        <option value="decote+">Plus petite décote</option>
+        <option value="decote-">Plus grosse décote</option>
+        <option value="entretien+">Entretien le moins cher</option>
+        <option value="entretien-">Entretien le plus cher</option>
+        <option value="solidite-">La plus solide</option>
+        <option value="solidite+">La moins solide</option>
+        <option value="km+">Le moins de kilomètres</option>
+        <option value="annee-">La plus récente</option>
+      </select></label>
+    <button type="button" id="ouvrir" aria-expanded="false" aria-controls="detail">Filtres</button>
+    <div id="detail">
+    <label class="champ" for="max">Prix max
+      <input id="max" type="range" min="25000" max="55000" step="1000" value="55000">
+      <output id="maxval" for="max"></output></label>
+    <label class="champ" for="cherche">Chercher
+      <input id="cherche" type="search" placeholder="Mazda, Abu Dhabi…" autocomplete="off"></label>
+    <label class="case"><input type="checkbox" id="gcc"> GCC</label>
+    <label class="case"><input type="checkbox" id="surs"> Particuliers les plus sûrs</label>
+    <label class="case"><input type="checkbox" id="cacher"> Cacher les expirées</label>
+    <label class="case"><input type="checkbox" id="gardees"> Mes gardées</label>
+    </div>
+  </div>
+</div></section>
+
+<main class="large">
+  <div class="tete" role="group" aria-label="Trier la liste">
+    <span></span><span></span>
+    <button type="button" data-tri="prix">Prix</button>
+    <button type="button" data-tri="decote">Décote en 3 ans</button>
+    <button type="button" data-tri="entretien">Entretien par an</button>
+    <button type="button" data-tri="solidite">Solidité</button>
+    <span></span>
+  </div>
+  <ol id="liste"></ol>
+  <p id="vide" hidden>Aucune offre ne correspond. Remonte le prix maximum ou enlève un filtre.</p>
+  <button type="button" id="plus" hidden>Afficher la suite</button>
+  <button type="button" id="anciennes" hidden></button>
+  <section id="ecartees" hidden>
+    <h2>Tentantes, mais écartées</h2>
+    <ul></ul>
+  </section>
+</main>
+
+<footer><div class="large">
+  <h2>Comment lire les chiffres</h2>
+  <dl>
+    <div><dt>En jaune</dt><dd>Les meilleures de la liste affichée pour ce critère.</dd></div>
+    <div><dt>Nouvelle annonce</dt><dd>Publiée pour la première fois la veille ou le jour de la sélection, d'après la date contenue dans le lien dubizzle. Une vieille annonce que le vendeur a remontée n'en est pas une.</dd></div>
+    <div><dt>Particulier</dt><dd>« Indices solides » : compte de particulier et détails concrets dans l'annonce (raison de la vente, factures, durée de possession). « Probable » : compte de particulier, mais texte générique. Dans les deux cas, demande la carte grise à son nom.</dd></div>
+    <div><dt>Face au marché</dt><dd>Prix comparé à au moins 3 annonces du même modèle, corrigées de l'année, du kilométrage et des specs. Rien n'est affiché quand il n'y en a pas assez.</dd></div>
+    <div><dt>Décote en 3 ans</dt><dd>Perte estimée à la revente, avec 60 000 km de plus et la négociation. Calculée à partir de 987 annonces dubizzle du 18 décembre 2026 ; compte une marge d'erreur de 10 points.</dd></div>
+    <div><dt>Entretien par an</dt><dd>Ordre de grandeur hors garantie, en AED. Coût moyen de la marque selon <a href="https://repairpal.com/reliability" target="_blank" rel="noopener">RepairPal</a>, ramené aux tarifs publiés aux Émirats par <a href="https://www.zigwheels.ae/car-news/new-guide-to-buying-a-car-in-the-uae-total-ownership-cost-explained" target="_blank" rel="noopener">ZigWheels</a> et <a href="https://www.yallamotor.com/news/after-sales-costs-gcc-2026-cheapest-service-parts-brands-data-55457" target="_blank" rel="noopener">YallaMotor</a>, plus élevé pour les V8 et les versions sportives. Pour Peugeot, Skoda, Alfa Romeo et les marques chinoises, c'est une estimation plus large.</dd></div>
+    <div><dt>Solidité sur 5</dt><dd>Moyenne de la marque selon <a href="https://www.whatcar.com/news/reliability-survey/n26159" target="_blank" rel="noopener">What Car? 2026</a>, <a href="https://www.cars.com/articles/tech-powertrain-glitches-drive-low-scores-in-j-d-power-dependability-study-521710" target="_blank" rel="noopener">J.D. Power 2026</a> et le coût des réparations RepairPal, corrigée quand un défaut connu touche le modèle. Elle ne dit rien de l'état de la voiture. « ? » : pas assez de recul.</dd></div>
+    <div><dt>Sous garantie</dt><dd>Garantie déclarée par le vendeur. Fais confirmer la date et le kilométrage de fin par la concession.</dd></div>
+    <div><dt>Expirée</dt><dd>L'annonce n'existe plus sur dubizzle. Les annonces suivies sont recontrôlées par roulement, tous les un à trois jours.</dd></div>
+    <div><dt>Garder</dt><dd>Enregistré sur cet appareil seulement : ton téléphone et ton ordinateur ont chacun leur liste.</dd></div>
+  </dl>
+</div></footer>
+
+<script id="donnees" type="application/json">/*DONNEES*/</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('donnees').textContent);
+const $ = s => document.querySelector(s);
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// espaces insécables : « 50 000 km » ne se coupe pas en fin de ligne
+const fin = t => esc(t).replace(/(\d) (?=\d{3}\b|km|AED|ch\b|L\b|ans\b|mois\b|%)/g, '$1\u00a0').replace(/« /g, '«\u00a0').replace(/ ([»:;?!])/g, '\u00a0$1');
+const nb = n => Math.round(n).toLocaleString('fr-FR').replace(/\s/g, '\u00a0');
+const JOURS = ['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
+const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const dt = s => { const [a,m,j] = s.split('-').map(Number); return new Date(a, m-1, j); };
+const court = s => { const d = dt(s); return `${d.getDate()} ${MOIS[d.getMonth()]}`; };
+const ecart = (a, b) => Math.round((dt(b) - dt(a)) / 864e5);
+const pl = (n, mot) => `${n} ${mot.split(' ').map(m => n > 1 ? m + 's' : m).join(' ')}`;
+
+const ROUES = '<circle cx="15" cy="20" r="4.6"/><circle cx="50" cy="20" r="4.6"/>';
+const ICONES = {
+  SUV: `<svg viewBox="0 0 64 25" aria-hidden="true"><path d="M2 19.5v-6.2c0-1.4.8-2.2 2.2-2.5l9.6-1.6 6-6C20.700 2.200 21.800 2 23 2h22.500c1.600 0 2.700.500 3.600 1.800l4.400 6 6.300.900c1.500.200 2.200 1 2.200 2.500v6.300h-5.800a6.200 6.200 0 0 0-12.400 0H21.200a6.200 6.200 0 0 0-12.400 0z"/>${ROUES}</svg>`,
+  Sport: `<svg viewBox="0 0 64 25" aria-hidden="true"><path d="M1.500 19.500v-3.200c0-1.300.700-2 2-2.300l13.200-2.600 8.600-4.900C27 5.600 28.600 5.200 30.500 5.200h6.500c2.300 0 4.200.600 6.200 1.900l6.600 4.300 9.500.600c2 .200 3.200 1.200 3.200 3.200v4.300h-6.300a6.200 6.200 0 0 0-12.400 0H21.200a6.200 6.200 0 0 0-12.400 0z"/>${ROUES}</svg>`,
+  Confort: `<svg viewBox="0 0 64 25" aria-hidden="true"><path d="M1.500 19.500v-4.700c0-1.500.800-2.300 2.300-2.500l11.700-1.600 7-5.600C23.700 4.200 25 3.800 26.500 3.800h11.800c1.700 0 2.900.400 4.200 1.500l6 5.200h10c2.500 0 4 1.200 4 3.600v5.400h-6.300a6.200 6.200 0 0 0-12.400 0H21.200a6.200 6.200 0 0 0-12.400 0z"/>${ROUES}</svg>`,
+  Garantie: '<svg viewBox="0 0 22 25" aria-hidden="true"><path fill-rule="evenodd" d="M11 1l9.500 3.200v7.300c0 6-3.700 10.200-9.500 12.500C5.200 21.700 1.500 17.500 1.500 11.500V4.200zm-1.300 15.600 7-7-1.900-1.900-5.100 5.100-2.500-2.500-1.900 1.900z"/></svg>'};
+const CATS = [['', 'Tout'], ['SUV', 'SUV'], ['Sport', 'Sport'], ['Confort', 'Confort'], ['Garantie', 'Sous garantie']];
+const NOMCAT = Object.fromEntries(CATS);
+const maj = D.mis_a_jour;
+const offres = D.offres.map(o => {
+  const m = D.modeles[o.modele] || {}, h = o.prix_hist || [];
+  return {...o, entretien: m.entretien, solidite: m.solidite,
+    ecart: o.marche && o.comparables >= 3 ? Math.round((o.prix / o.marche - 1) * 100) : null,
+    avant: h.length > 1 ? h[h.length - 2][1] : null, change: h.length > 1 ? h[h.length - 1][0] : null, finie: !!o.expiree_le,
+    neuve: ecart(o.publiee, o.jour) <= 1};
+});
+const dates = [...new Set(offres.map(o => o.jour))].sort().reverse();
+
+let memoire = {};
+try { memoire = JSON.parse(localStorage.getItem('voitures') || '{}'); } catch {}
+const garde = new Set(memoire.garde || []);
+const etat = {jour: dates[0], cat: '', tri: 'rang+', max: 55000, mot: '', n: 60, vieilles: false};
+// un onglet ne montre d'abord que ses nouvelles annonces ; les autres attendent derrière un bouton
+const separe = j => !!j && !D.journal[j]?.tout_montrer && offres.some(o => o.jour === j && o.neuve);
+const sauver = () => { try { localStorage.setItem('voitures', JSON.stringify({garde: [...garde]})); } catch {} };
+const lireHash = () => { const h = location.hash.slice(1); if (h === 'toutes') etat.jour = ''; else if (dates.includes(h)) etat.jour = h; };
+lireHash();
+
+const sans = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const texte = o => sans(`${o.nom} ${o.annee} ${o.ville} ${o.specs} ${NOMCAT[o.cat]} ${o.pourquoi} ${o.averifier}`);
+
+function visibles() {
+  const mots = sans(etat.mot).split(/\s+/).filter(Boolean);
+  let L = offres.filter(o => (!etat.jour || o.jour === etat.jour) && (etat.max >= 55000 || o.prix <= etat.max)
+    && (!$('#gcc').checked || o.specs === 'GCC') && (!$('#surs').checked || o.vendeur === 'solide')
+    && (!$('#cacher').checked || !o.finie) && (!$('#gardees').checked || garde.has(o.id))
+    && mots.every(m => texte(o).includes(m)));
+  const tout = !separe(etat.jour) || etat.vieilles || mots.length > 0 || $('#gardees').checked;
+  const cachees = tout ? 0 : L.filter(o => !o.neuve && (!etat.cat || o.cat === etat.cat)).length;
+  if (!tout) L = L.filter(o => o.neuve);
+  const parCat = Object.fromEntries(CATS.map(([c]) => [c, L.filter(o => !c || o.cat === c).length]));
+  L = L.filter(o => !etat.cat || o.cat === etat.cat);
+  const cle = etat.tri.slice(0, -1), sens = etat.tri.endsWith('-') ? -1 : 1;
+  const ordre = Object.fromEntries(CATS.map(([c], i) => [c, i]));
+  const parRang = (a, b) => b.jour.localeCompare(a.jour) || (D.journal[a.jour]?.par_categorie ? ordre[a.cat] - ordre[b.cat] : 0) || a.rang - b.rang;
+  // les expirées en dernier, puis celles dont la valeur manque
+  L.sort((a, b) => a.finie - b.finie || (cle === 'rang' ? parRang(a, b)
+    : (a[cle] == null) - (b[cle] == null) || (a[cle] == null ? 0 : sens * (a[cle] - b[cle])) || a.prix - b.prix));
+  return [L, parCat, cachees];
+}
+
+// Surligner les 20 % meilleures de la liste affichée, par critère
+function seuils(L) {
+  const s = {};
+  for (const [c, sens] of [['decote', 1], ['entretien', 1], ['solidite', -1]]) {
+    const t = L.filter(o => !o.finie && o[c] != null).map(o => o[c]).sort((a, b) => sens * (a - b));
+    s[c] = t.length < 5 ? null : t[Math.max(0, Math.round(t.length * .2) - 1)];
+  }
+  return s;
+}
+
+function ligne(o, i, s) {
+  const fluo = (ok, t) => ok && !o.finie ? `<mark>${t}</mark>` : t;
+  const age = o.publiee ? ecart(o.publiee, maj) : 0;
+  const faits = [NOMCAT[o.cat], `${nb(o.km)} km`, o.specs === 'GCC' ? 'GCC' : `specs ${o.specs}`, o.ville].join(', ');
+  const marche = o.ecart == null ? '' : `<small>${o.ecart < -2 ? `${-o.ecart}\u00a0% sous le marché` : o.ecart > 2 ? `${o.ecart}\u00a0% au-dessus du marché` : 'au prix du marché'}</small>`;
+  return `<li class="offre${o.finie ? ' finie' : ''}">
+  <span class="rang chiffre">${i + 1}</span>
+  <div class="id">
+    <h3><a href="${esc(o.lien)}" target="_blank" rel="noopener">${esc(o.nom)} ${o.annee}</a></h3>
+    <p class="faits">${esc(faits)}</p>
+    ${o.finie ? `<span class="tampon">Expirée le ${court(o.expiree_le)}</span>` : ''}
+    <p>${fin(o.pourquoi)}${o.autre ? ` Voir aussi : <a href="${esc(o.autre.lien)}" target="_blank" rel="noopener">${fin(o.autre.nom)}</a>.` : ''}</p>
+    ${o.averifier ? `<p class="verif"><b>À vérifier.</b> ${fin(o.averifier)}</p>` : ''}
+    <p>Particulier${o.vendeur === 'solide' ? ' : indices solides' : ' probable'}${o.finie ? '' : age > 1 ? `, en ligne depuis ${pl(age, 'jour')}` : age === 1 ? ', publiée hier' : ', publiée aujourd\'hui'}.${etat.jour ? '' : ` Sélection du ${court(o.jour).replace(/\.$/, '')}.`}</p>
+  </div>
+  <div class="prix"><span class="chiffre">${nb(o.prix)}</span> <small>AED</small>${o.avant > o.prix ? `<small class="baisse">${nb(o.avant)} avant le ${court(o.change)}</small>` : ''}${marche}</div>
+  <div class="mesure" data-l="Décote 3 ans"><span class="chiffre">${fluo(s.decote != null && o.decote <= s.decote, `${o.decote}\u00a0%`)}</span><small>revente vers ${nb(o.revente)}</small></div>
+  <div class="mesure" data-l="Entretien"><span class="chiffre">${fluo(s.entretien != null && o.entretien <= s.entretien, nb(o.entretien))}</span><small>AED par an</small></div>
+  <div class="mesure" data-l="Solidité"><span class="chiffre">${o.solidite == null ? '?' : fluo(s.solidite != null && o.solidite >= s.solidite, o.solidite.toFixed(1).replace('.', ','))}</span><small>${o.solidite == null ? 'peu de recul' : 'sur 5'}</small></div>
+  <div class="actions"><a class="bouton" href="${esc(o.lien)}" target="_blank" rel="noopener">Voir l'annonce</a>
+    <button type="button" class="garder" data-garder="${esc(o.id)}" aria-pressed="${garde.has(o.id)}">${garde.has(o.id) ? 'Gardée' : 'Garder'}</button></div>
+</li>`;
+}
+
+function journal() {
+  const j = etat.jour, N = D.journal[j] || {}, note = fin(N.note || '');
+  if (!j) return 'Toutes les annonces suivies, de la sélection la plus récente à la plus ancienne.';
+  const duJour = offres.filter(o => o.jour === j), neuves = duJour.length, recentes = duJour.filter(o => o.neuve).length;
+  const premiere = j === dates[dates.length - 1];
+  const noms = L => L.map(o => `${esc(o.nom)} ${o.annee}`).join(', ');
+  const finies = offres.filter(o => o.expiree_le === j), baisses = offres.filter(o => o.change === j && o.avant > o.prix);
+  return `<b>${premiere ? `Première sélection\u00a0: ${neuves} offres` : separe(j) ? `${pl(recentes, 'nouvelle annonce')}, ${recentes > 1 ? 'publiées' : 'publiée'} la veille ou le jour même` : `${pl(neuves, 'offre')} ce jour-là`}.</b> `
+    + (finies.length ? `${pl(finies.length, 'annonce expirée')}\u00a0: ${noms(finies)}. ` : premiere ? '' : 'Aucune annonce suivie n\'a expiré. ')
+    + (baisses.length ? `Prix en baisse\u00a0: ${noms(baisses)}. ` : '') + note;
+}
+
+function dessiner() {
+  const [L, parCat, cachees] = visibles(), s = seuils(L);
+  const x = $('#dates').scrollLeft;
+  $('#dates').innerHTML = dates.map(d => `<button type="button" class="plaque" data-jour="${d}" aria-pressed="${etat.jour === d}"><small>${JOURS[dt(d).getDay()]}</small><span class="chiffre">${court(d)}</span></button>`).join('')
+    + (dates.length > 1 ? `<button type="button" class="plaque" data-jour="" aria-pressed="${!etat.jour}"><span class="chiffre">Toutes</span></button>` : '');
+  $('#dates').scrollLeft = x;
+  $('#cats').innerHTML = CATS.map(([c, t]) => `<button type="button" data-cat="${c}" aria-pressed="${etat.cat === c}">${ICONES[c] || ''}<span>${t} <small>${parCat[c]}</small></span></button>`).join('');
+  $('#journal').innerHTML = journal();
+  $('#maxval').textContent = `${nb(etat.max)} AED`;
+  $('#tri').value = etat.tri;
+  document.querySelectorAll('.tete button').forEach(b => {
+    if (etat.tri.slice(0, -1) === b.dataset.tri) b.dataset.sens = etat.tri.slice(-1); else delete b.dataset.sens; });
+  const actifs = (etat.max < 55000) + !!etat.mot + ['gcc', 'surs', 'cacher', 'gardees'].filter(i => $('#' + i).checked).length;
+  $('#ouvrir').textContent = actifs ? `Filtres (${actifs})` : 'Filtres';
+  $('#liste').innerHTML = L.slice(0, etat.n).map((o, i) => ligne(o, i, s)).join('');
+  $('#vide').hidden = L.length > 0;
+  $('#vide').textContent = cachees ? 'Aucune nouvelle annonce ici.' : 'Aucune offre ne correspond. Remonte le prix maximum ou enlève un filtre.';
+  $('#plus').hidden = L.length <= etat.n;
+  $('#anciennes').hidden = !cachees;
+  $('#anciennes').textContent = `Voir ${pl(cachees, 'annonce')} plus ${cachees > 1 ? 'anciennes' : 'ancienne'}`;
+  const E = (D.journal[etat.jour] || {}).ecartees || [];
+  $('#ecartees').hidden = !E.length;
+  $('#ecartees ul').innerHTML = E.map(e => `<li><b>${fin(e.nom)}</b>${fin(e.raison)}${e.lien ? ` <a href="${esc(e.lien)}" target="_blank" rel="noopener">Voir l'annonce</a>` : ''}</li>`).join('');
+}
+
+const vives = offres.filter(o => !o.finie).length, mortes = offres.length - vives;
+$('#resume').textContent = `Mis à jour le ${court(maj)} ${dt(maj).getFullYear()} : ${pl(vives, 'annonce')} en ligne, ${mortes ? pl(mortes, 'expirée') : 'aucune expirée'}.`;
+
+const change = f => e => { if (f(e) === false) return; etat.n = 60; dessiner(); };
+$('#dates').addEventListener('click', change(e => { const b = e.target.closest('[data-jour]'); if (!b) return false;
+  etat.jour = b.dataset.jour; etat.vieilles = false; history.replaceState(null, '', '#' + (etat.jour || 'toutes')); }));
+$('#cats').addEventListener('click', change(e => { const b = e.target.closest('[data-cat]'); if (!b) return false; etat.cat = b.dataset.cat; }));
+$('#tri').addEventListener('change', change(e => { etat.tri = e.target.value; }));
+$('#max').addEventListener('input', change(e => { etat.max = +e.target.value; }));
+$('#cherche').addEventListener('input', change(e => { etat.mot = e.target.value; }));
+for (const id of ['gcc', 'surs', 'cacher', 'gardees']) $('#' + id).addEventListener('change', change(() => {}));
+$('#ouvrir').addEventListener('click', e => { const o = $('#detail').classList.toggle('ouvert'); e.target.setAttribute('aria-expanded', o); });
+$('.tete').addEventListener('click', change(e => { const b = e.target.closest('[data-tri]'); if (!b) return false;
+  const c = b.dataset.tri, depart = c === 'solidite' ? '-' : '+', autre = depart === '+' ? '-' : '+';
+  etat.tri = c + (etat.tri === c + depart ? autre : depart); }));
+$('#liste').addEventListener('click', e => { const b = e.target.closest('[data-garder]'); if (!b) return;
+  const id = b.dataset.garder; garde.has(id) ? garde.delete(id) : garde.add(id); sauver();
+  if ($('#gardees').checked) dessiner(); else { b.setAttribute('aria-pressed', garde.has(id)); b.textContent = garde.has(id) ? 'Gardée' : 'Garder'; } });
+$('#plus').addEventListener('click', () => { etat.n += 60; dessiner(); });
+$('#anciennes').addEventListener('click', () => { etat.vieilles = true; dessiner(); });
+addEventListener('hashchange', () => { lireHash(); dessiner(); });
+/*APERCU*/
+dessiner();
+}
+</script>
+</body>
+</html>
