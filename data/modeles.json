@@ -278,6 +278,15 @@
   "note": "",
   "verifie_le": "2026-12-21"
  },
+ "hyundai-sonata": {
+  "marque": "Hyundai",
+  "modele": "Sonata",
+  "entretien": 2600,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-22"
+ },
  "hyundai-sonata-hybride": {
   "marque": "Hyundai",
   "modele": "Sonata hybride",
@@ -340,6 +349,15 @@
   "confiance": "moyenne",
   "note": "",
   "verifie_le": "2026-12-18"
+ },
+ "jaguar-f-pace": {
+  "marque": "Jaguar",
+  "modele": "F-Pace",
+  "entretien": 6200,
+  "solidite": 1.5,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-22"
  },
  "jeep-cherokee": {
   "marque": "Jeep",
