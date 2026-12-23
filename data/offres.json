@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-22",
+ "mis_a_jour": "2026-12-23",
  "journal": {
   "2026-12-18": {
    "par_categorie": true,
@@ -1681,7 +1681,7 @@
    "decote": 44,
    "revente": 25000,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Finition haute, compte de 2015. Le plus de voiture récente pour le prix.",
    "averifier": "",
@@ -1774,7 +1774,7 @@
    "decote": 46,
    "revente": 24500,
    "publiee": "2026-11-27",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Finition la plus haute du modèle.",
    "averifier": "",
@@ -1805,7 +1805,7 @@
    "decote": 42,
    "revente": 29500,
    "publiee": "2026-11-23",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Très peu roulé pour une 2024.",
    "averifier": "Compte créé en 2026.",
@@ -1836,7 +1836,7 @@
    "decote": 42,
    "revente": 23500,
    "publiee": "2026-12-05",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Compte de 2017, la moins chère des récentes.",
    "averifier": "",
@@ -1867,7 +1867,7 @@
    "decote": 44,
    "revente": 30500,
    "publiee": "2026-11-24",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Première main, peinture d'origine, garantie annoncée jusqu'à 150 000 km. Au plafond, à négocier.",
    "averifier": "",
@@ -1906,7 +1906,7 @@
    "decote": 30,
    "revente": 36500,
    "publiee": "2026-12-04",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Première main, sans accident, historique Mitsubishi complet. Au plafond, à négocier.",
    "averifier": "",
@@ -1937,8 +1937,8 @@
    "decote": 37,
    "revente": 34500,
    "publiee": "2026-11-20",
-   "vue_le": "2026-12-21",
-   "expiree_le": null,
+   "vue_le": "2026-12-23",
+   "expiree_le": "2026-12-23",
    "pourquoi": "La seule premium des récentes. Vise 50 000.",
    "averifier": "",
    "lien": "https://uae.dubizzle.com/motors/used-cars/audi/a3/2026/11/20/audi-a3-2022-35-tfsi-standard-gcc-specs-39-807---e5d1ca76f5ec4774bf6a9d79749df39b/"
@@ -1968,7 +1968,7 @@
    "decote": 34,
    "revente": 29500,
    "publiee": "2026-11-30",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Révisions faites à temps.",
    "averifier": "Deux annonces actives, compte de 2025.",
@@ -2030,7 +2030,7 @@
    "decote": 50,
    "revente": 24000,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Un seul propriétaire, garantie annoncée jusqu'en 2029, révisée tous les 6 mois. Elle ne vaut le coup que négociée.",
    "averifier": "",
@@ -2061,7 +2061,7 @@
    "decote": 44,
    "revente": 30500,
    "publiee": "2026-12-16",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Roule sans borne, mais perd alors une partie de son intérêt.",
    "averifier": "",
@@ -2096,7 +2096,7 @@
    "decote": 39,
    "revente": 30500,
    "publiee": "2026-11-25",
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null,
    "pourquoi": "Un faux air de Wrangler, compte de 2018.",
    "averifier": "Kilométrage élevé pour une 2023.",
@@ -2130,7 +2130,7 @@
    "comparables": 12,
    "decote": 27,
    "revente": 34000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2161,7 +2161,7 @@
    "comparables": 7,
    "decote": 33,
    "revente": 21000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2192,7 +2192,7 @@
    "comparables": 8,
    "decote": 30,
    "revente": 33000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2254,7 +2254,7 @@
    "comparables": 8,
    "decote": 29,
    "revente": 36000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2316,7 +2316,7 @@
    "comparables": 8,
    "decote": 25,
    "revente": 26500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2347,7 +2347,7 @@
    "comparables": 4,
    "decote": 39,
    "revente": 33500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2378,7 +2378,7 @@
    "comparables": 9,
    "decote": 31,
    "revente": 37500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2409,7 +2409,7 @@
    "comparables": 0,
    "decote": 33,
    "revente": 33000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2440,7 +2440,7 @@
    "comparables": 7,
    "decote": 33,
    "revente": 30500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2471,7 +2471,7 @@
    "comparables": 8,
    "decote": 36,
    "revente": 18500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2502,7 +2502,7 @@
    "comparables": 6,
    "decote": 34,
    "revente": 26000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2533,7 +2533,7 @@
    "comparables": 5,
    "decote": 32,
    "revente": 33000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2595,7 +2595,7 @@
    "comparables": 6,
    "decote": 37,
    "revente": 26500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2626,7 +2626,7 @@
    "comparables": 6,
    "decote": 27,
    "revente": 31500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2657,7 +2657,7 @@
    "comparables": 3,
    "decote": 27,
    "revente": 19000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2688,7 +2688,7 @@
    "comparables": 10,
    "decote": 35,
    "revente": 31000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2719,7 +2719,7 @@
    "comparables": 5,
    "decote": 30,
    "revente": 21000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2750,7 +2750,7 @@
    "comparables": 8,
    "decote": 27,
    "revente": 29500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2781,7 +2781,7 @@
    "comparables": 4,
    "decote": 30,
    "revente": 31000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2812,8 +2812,8 @@
    "comparables": 4,
    "decote": 39,
    "revente": 26500,
-   "vue_le": "2026-12-21",
-   "expiree_le": null
+   "vue_le": "2026-12-23",
+   "expiree_le": "2026-12-23"
   },
   {
    "id": "6b8d854d8daa43f1b8f78e7aeb3aa1d1",
@@ -2823,7 +2823,7 @@
    "modele": "mini-cooper",
    "nom": "MINI Cooper C",
    "annee": 2021,
-   "prix": 41000,
+   "prix": 48000,
    "km": 97350,
    "specs": "GCC",
    "ville": "Dubaï",
@@ -2837,13 +2837,17 @@
     [
      "2026-12-20",
      41000
+    ],
+    [
+     "2026-12-23",
+     48000
     ]
    ],
    "marche": 44539,
    "comparables": 4,
-   "decote": 32,
+   "decote": 42,
    "revente": 28000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2874,7 +2878,7 @@
    "comparables": 8,
    "decote": 29,
    "revente": 26000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2905,7 +2909,7 @@
    "comparables": 7,
    "decote": 29,
    "revente": 31500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2936,7 +2940,7 @@
    "comparables": 1,
    "decote": 34,
    "revente": 17500,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2967,7 +2971,7 @@
    "comparables": 6,
    "decote": 34,
    "revente": 33000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -2998,7 +3002,7 @@
    "comparables": 9,
    "decote": 27,
    "revente": 27000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -3029,7 +3033,7 @@
    "comparables": 0,
    "decote": 30,
    "revente": 34000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -3060,7 +3064,7 @@
    "comparables": 13,
    "decote": 41,
    "revente": 28000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
@@ -3091,7 +3095,7 @@
    "comparables": 7,
    "decote": 34,
    "revente": 27000,
-   "vue_le": "2026-12-21",
+   "vue_le": "2026-12-23",
    "expiree_le": null
   },
   {
