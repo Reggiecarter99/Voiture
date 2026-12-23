@@ -199,6 +199,29 @@
      "raison": "Américaine, et le texte est une longue liste d'options façon catalogue, signe de professionnel. Le Fengon 580 2024 à 35 000 est écarté pour un texte du même genre et une revente faible."
     }
    ]
+  },
+  "2026-12-23": {
+   "note": "Environ 33 annonces « Owner » de 15 000 à 55 000 AED publiées le 22 décembre sur les 6 premières pages, aucune encore le 23 au matin : une seule passe tous les critères. Les autres sont des utilitaires, des voitures basiques ou trop kilométrées, ou des comptes sans lien vers un profil. Aucune photo n'a pu être regardée : si tu vois un logo, un showroom ou un éclairage de studio, passe à la suivante.",
+   "ecartees": [
+    {
+     "nom": "Ford Mustang EcoBoost cabriolet 2022 à 53 000 AED, 49 950 km",
+     "raison": "La plus tentante : cabriolet américain peu roulé, usage personnel, petits défauts signalés honnêtement. Mais 53 000 dépasse le budget pour un prix au niveau du marché, et le texte est un modèle rempli à la va-vite (notes laissées en russe).",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/ford/mustang/2026/12/22/ford-mustang-ecoboost-2022-american-specs-2-988---b771cfa41af2464bacfc2c41fad23b4a/"
+    },
+    {
+     "nom": "Kia Sportage LX 2020 à 34 000 AED, 88 000 km",
+     "raison": "Américain, à peine 15 % sous un GCC équivalent, finition de base et texte générique.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/kia/sportage/2026/12/22/kia-sportage-lx-2020-american-specs-excell-14-613---ea2a616482a24abba415f6cc2c1bdf1e/"
+    },
+    {
+     "nom": "Chevrolet Captiva Premier 2023 à 34 500 AED et Kia Telluride LX 2020 à 48 000 AED",
+     "raison": "Pas de lien vers le profil du vendeur, et « Contact us » dans le texte du Captiva : des signes de professionnel. Le Telluride a en plus 141 100 km."
+    },
+    {
+     "nom": "Ford Mustang EcoBoost 2020 à 45 000 AED, 110 000 km",
+     "raison": "Texte générique, CarPlay non confirmé, et plus chère qu'une 2022 avec 93 000 km déjà proposée."
+    }
+   ]
   }
  },
  "offres": [
@@ -3530,6 +3553,37 @@
    "decote": 42,
    "revente": 21500,
    "vue_le": "2026-12-22",
+   "expiree_le": null
+  },
+  {
+   "id": "c863e196b490475484770e4ece12459f",
+   "jour": "2026-12-23",
+   "rang": 1,
+   "cat": "SUV",
+   "modele": "kia-sorento",
+   "nom": "Kia Sorento EX",
+   "annee": 2020,
+   "prix": 36000,
+   "km": 86000,
+   "specs": "US",
+   "ville": "Sharjah",
+   "vendeur": "probable",
+   "photos": "non vues",
+   "publiee": "2026-12-22",
+   "pourquoi": "Grand SUV 7 places, finition EX, CarPlay, détection d'angle mort, première main et sans accident selon l'annonce. Environ 25 % sous les Sorento GCC de 2020 et 2021, affichées de 44 300 à 50 000 AED avec plus de kilomètres.",
+   "averifier": "Américaine : demande le VIN et le rapport d'historique (accident, inondation). Texte assez générique : demande les factures d'entretien et la carte grise à son nom.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/kia/sorento/2026/12/22/2020-kia-sorento-ex-american-specs-12-576---c863e196b490475484770e4ece12459f/",
+   "prix_hist": [
+    [
+     "2026-12-23",
+     36000
+    ]
+   ],
+   "marche": 39103,
+   "comparables": 5,
+   "decote": 32,
+   "revente": 24500,
+   "vue_le": "2026-12-23",
    "expiree_le": null
   }
  ]

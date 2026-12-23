@@ -413,6 +413,15 @@
   "note": "",
   "verifie_le": "2026-12-18"
  },
+ "kia-sorento": {
+  "marque": "Kia",
+  "modele": "Sorento",
+  "entretien": 2600,
+  "solidite": 4.2,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-23"
+ },
  "lexus-is": {
   "marque": "Lexus",
   "modele": "IS 350",
