@@ -222,6 +222,25 @@
      "raison": "Texte générique, CarPlay non confirmé, et plus chère qu'une 2022 avec 93 000 km déjà proposée."
     }
    ]
+  },
+  "2026-12-24": {
+   "note": "Environ 40 annonces « Owner » de 15 000 à 55 000 AED publiées le 23 décembre et une le 24, sur les 6 premières pages : une seule passe tous les critères. Les autres sont des utilitaires, des voitures basiques ou très kilométrées, ou des comptes sans lien vers un profil. Aucune photo n'a pu être regardée : si tu vois un logo, un showroom ou un éclairage de studio, passe à la suivante.",
+   "ecartees": [
+    {
+     "nom": "Land Rover Discovery Sport HSE 2019 à 36 500 AED, 90 000 km",
+     "raison": "La plus tentante : SUV GCC élégant, très bon prix. Mais pas de lien vers le profil du vendeur, un texte façon catalogue, et la page indique une conduite à droite, inhabituelle pour une GCC.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/land-rover/discovery-sport/2026/12/24/2019-land-rover-discovery-sport-hse-gcc-sp-2-037---3e58389eb86f4f4c9d0231ecebc28586/"
+    },
+    {
+     "nom": "Mercedes A220 4MATIC 2019 à 42 000 AED, 77 650 km",
+     "raison": "Américaine et pas 15 % moins chère qu'une GCC (une A220 GCC de 2020 déjà proposée est à 45 000), avec un texte façon catalogue.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/mercedes-benz/a-class/2026/12/23/mercedes-benz-a-class-2019-a-220-4matic-am-2-604---893df2d8e6384f32a4f091718061f3bf/"
+    },
+    {
+     "nom": "Chevrolet Trailblazer LTZ 2020 à 29 000 AED, 89 000 km",
+     "raison": "Pas de lien vers le profil du vendeur, annonce dans une zone de garages (Ras Al Khor)."
+    }
+   ]
   }
  },
  "offres": [
@@ -3592,6 +3611,37 @@
    "decote": 32,
    "revente": 24500,
    "vue_le": "2026-12-23",
+   "expiree_le": null
+  },
+  {
+   "id": "816fb8d084a442d5b6fb3ae33513dbbb",
+   "jour": "2026-12-24",
+   "rang": 1,
+   "cat": "Confort",
+   "modele": "bmw-serie-5",
+   "nom": "BMW 520i Executive",
+   "annee": 2019,
+   "prix": 49000,
+   "km": 83656,
+   "specs": "GCC",
+   "ville": "Dubaï",
+   "vendeur": "probable",
+   "photos": "non vues",
+   "publiee": "2026-12-23",
+   "pourquoi": "Grande berline allemande GCC, cuir, toit ouvrant, CarPlay. La moins kilométrée des Série 5 de 2019-2020 à ce prix : les autres sont affichées de 49 000 à 59 000 AED avec 110 000 km ou plus. Compte vérifié.",
+   "averifier": "Texte générique : demande l'historique d'entretien BMW, la carte grise à son nom et pourquoi il vend. Entretien coûteux : fais inspecter la voiture.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/bmw/5-series/2026/12/23/2019-bmw-5-series-520i-executive-gcc-specs-2-792---816fb8d084a442d5b6fb3ae33513dbbb/",
+   "prix_hist": [
+    [
+     "2026-12-24",
+     49000
+    ]
+   ],
+   "marche": 54963,
+   "comparables": 5,
+   "decote": 30,
+   "revente": 34000,
+   "vue_le": "2026-12-24",
    "expiree_le": null
   }
  ]

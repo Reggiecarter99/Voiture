@@ -53,6 +53,15 @@
   "note": "",
   "verifie_le": "2026-12-18"
  },
+ "bmw-serie-5": {
+  "marque": "BMW",
+  "modele": "Série 5",
+  "entretien": 5300,
+  "solidite": 2.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2026-12-24"
+ },
  "bmw-x1": {
   "marque": "BMW",
   "modele": "X1",
