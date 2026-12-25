@@ -241,6 +241,29 @@
      "raison": "Pas de lien vers le profil du vendeur, annonce dans une zone de garages (Ras Al Khor)."
     }
    ]
+  },
+  "2026-12-25": {
+   "note": "Environ 38 annonces « Owner » de 15 000 à 55 000 AED publiées le 24 décembre sur les 6 premières pages, aucune encore le 25 au matin : une seule passe tous les critères. Plusieurs belles voitures (Tiguan, T-Roc, Audi Q2) viennent de comptes sans lien vers un profil. Aucune photo n'a pu être regardée : si tu vois un logo, un showroom ou un éclairage de studio, passe à la suivante.",
+   "ecartees": [
+    {
+     "nom": "Volkswagen Tiguan Highline 2018 à 41 000 AED, 80 000 km",
+     "raison": "La plus tentante : GCC, première main, carnet d'entretien et deux clés selon l'annonce. Mais pas de lien vers le profil du vendeur, et une longue liste d'options façon catalogue.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/volkswagen/tiguan/2026/12/24/low-mileage-2-keys-volkswagen-tiguan-2018--2-108---4e5151121dbe4207a3a1c498fb4e092d/"
+    },
+    {
+     "nom": "Volkswagen T-Roc Trend 2021 à 34 500 AED et Audi Q2 2018 à 46 000 AED",
+     "raison": "Pas de lien vers le profil du vendeur, textes génériques."
+    },
+    {
+     "nom": "BMW 330i 2018 à 44 999 AED, 108 500 km",
+     "raison": "Américaine, pas nettement 15 % moins chère qu'une GCC, texte façon catalogue.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/bmw/3-series/2026/12/24/2018-bmw-3-series-330i-private-party-no-ac-2-198---cdefded1082f4a2c952773d32244f71e/"
+    },
+    {
+     "nom": "GMC Terrain Denali 2019 à 35 000 AED, 112 000 km",
+     "raison": "Beaucoup de kilomètres pour l'année et un texte générique."
+    }
+   ]
   }
  },
  "offres": [
@@ -3650,6 +3673,37 @@
    "decote": 30,
    "revente": 34000,
    "vue_le": "2026-12-24",
+   "expiree_le": null
+  },
+  {
+   "id": "099b177c595a4c76a711ed7d7f3df6e4",
+   "jour": "2026-12-25",
+   "rang": 1,
+   "cat": "SUV",
+   "modele": "cadillac-xt5",
+   "nom": "Cadillac XT5 Premium Luxury AWD",
+   "annee": 2018,
+   "prix": 42000,
+   "km": 72000,
+   "specs": "GCC",
+   "ville": "Dubaï",
+   "vendeur": "solide",
+   "photos": "non vues",
+   "publiee": "2026-12-24",
+   "pourquoi": "SUV de luxe GCC, quatre roues motrices, V6, toit panoramique, sièges à mémoire, Bose, CarPlay. Entretien complet chez le concessionnaire Cadillac, kilométrage d'origine et deux clés selon l'annonce. La moins roulée des XT5 GCC en vente : les autres ont plus de 145 000 km. Le prix est environ 15 % au-dessus du marché calculé, surtout parce que les autres XT5 ont deux fois plus de kilomètres : négocie vers 38 000.",
+   "averifier": "Demande le carnet d'entretien du concessionnaire et la carte grise à son nom. Une américaine revend moins bien qu'une japonaise : compte une décote plus forte.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/cadillac/xt5/2026/12/24/cadillac-xt5-premium-luxury-2018-gcc-specs-2-127---099b177c595a4c76a711ed7d7f3df6e4/",
+   "prix_hist": [
+    [
+     "2026-12-25",
+     42000
+    ]
+   ],
+   "marche": 35869,
+   "comparables": 5,
+   "decote": 40,
+   "revente": 25000,
+   "vue_le": "2026-12-25",
    "expiree_le": null
   }
  ]

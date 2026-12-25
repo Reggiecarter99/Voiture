@@ -89,6 +89,15 @@
   "note": "Entretien : milieu de la fourchette iCarTea 2026 pour les marques chinoises (2 000 à 5 000 AED). Aucune mesure de fiabilité publiée",
   "verifie_le": "2026-12-18"
  },
+ "cadillac-xt5": {
+  "marque": "Cadillac",
+  "modele": "XT5",
+  "entretien": 4300,
+  "solidite": 3.7,
+  "confiance": "moyenne",
+  "note": "",
+  "verifie_le": "2026-12-25"
+ },
  "chery-tiggo-7": {
   "marque": "Chery",
   "modele": "Tiggo 7",
