@@ -264,6 +264,20 @@
      "raison": "Beaucoup de kilomètres pour l'année et un texte générique."
     }
    ]
+  },
+  "2026-12-26": {
+   "note": "Environ 37 annonces « Owner » de 15 000 à 55 000 AED publiées le 25 décembre et une le 26, sur les 6 premières pages : deux passent tous les critères. Les autres sont surtout des taxis, des petites voitures basiques et des utilitaires. Aucune photo n'a pu être regardée : si tu vois un logo, un showroom ou un éclairage de studio, passe à la suivante.",
+   "ecartees": [
+    {
+     "nom": "Jeep Compass Longitude 2019 à 38 000 AED, 51 000 km",
+     "raison": "La plus tentante : GCC, peu roulée, CarPlay. Mais pas de lien vers le profil du vendeur, et un texte générique.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/jeep/compass/2026/12/25/longitude-gcc-specs-no-accident-2-986---585fb435621540a2b078ab3a8a928245/"
+    },
+    {
+     "nom": "Suzuki Jimny GLX 2019 à 52 000 AED, 62 000 km",
+     "raison": "Au-dessus du budget pour un petit 4x4 de 2019, annonce dans une zone de garages (Ras Al Khor)."
+    }
+   ]
   }
  },
  "offres": [
@@ -3720,6 +3734,68 @@
    "decote": 40,
    "revente": 25000,
    "vue_le": "2026-12-25",
+   "expiree_le": null
+  },
+  {
+   "id": "e95764c5d0c240368ee33f78b085052c",
+   "jour": "2026-12-26",
+   "rang": 1,
+   "cat": "Sport",
+   "modele": "lexus-is",
+   "nom": "Lexus IS 300 F Sport",
+   "annee": 2018,
+   "prix": 42500,
+   "km": 76046,
+   "specs": "US",
+   "ville": "Ajman",
+   "vendeur": "solide",
+   "photos": "non vues",
+   "publiee": "2026-12-25",
+   "pourquoi": "Berline sportive Lexus, 2.0 turbo, finition F Sport, toit ouvrant. Le vendeur, au compte vérifié, l'a importée et immatriculée lui-même et l'a gardée trois ans. Environ 40 % sous les IS 300 GCC (65 000 à 75 000 AED) et moins chère qu'une IS 300 F Sport américaine de 2019 avec 167 000 km.",
+   "averifier": "Un prix si bas cache souvent quelque chose : le vendeur dit avoir fait repeindre toute la voiture récemment. Demande pourquoi, le VIN et le rapport d'accident américain, et fais contrôler l'épaisseur de peinture. CarPlay non confirmé.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/lexus/is-series/2026/12/25/2018-lexus-is-300-f-sport-76046-km-america-14-597---e95764c5d0c240368ee33f78b085052c/",
+   "prix_hist": [
+    [
+     "2026-12-26",
+     42500
+    ]
+   ],
+   "marche": 62248,
+   "comparables": 5,
+   "decote": 17,
+   "revente": 35500,
+   "vue_le": "2026-12-26",
+   "expiree_le": null
+  },
+  {
+   "id": "b7ca041dca5d444aa703c652c6df814b",
+   "jour": "2026-12-26",
+   "rang": 2,
+   "cat": "SUV",
+   "modele": "peugeot-3008",
+   "nom": "Peugeot 3008 Active Plus",
+   "annee": 2023,
+   "prix": 47000,
+   "km": 80777,
+   "specs": "GCC",
+   "ville": "Abu Dhabi",
+   "vendeur": "solide",
+   "photos": "non vues",
+   "publiee": "2026-12-25",
+   "pourquoi": "SUV français récent, GCC, CarPlay, film de protection sur toute la carrosserie, peinture d'origine, batterie neuve et vidange récente. Une vraie raison de vendre : ils achètent une maison.",
+   "averifier": "Un peu cher : les autres 3008 de 2023 et 2024 sont à 43 000-48 000 AED avec moins de kilomètres. Négocie vers 43 000 et demande les factures d'entretien.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/peugeot/3008/2026/12/25/peugeot-3008-active-plus-2023-gcc-specs-3-280---b7ca041dca5d444aa703c652c6df814b/",
+   "prix_hist": [
+    [
+     "2026-12-26",
+     47000
+    ]
+   ],
+   "marche": 42284,
+   "comparables": 5,
+   "decote": 43,
+   "revente": 27000,
+   "vue_le": "2026-12-26",
    "expiree_le": null
   }
  ]
