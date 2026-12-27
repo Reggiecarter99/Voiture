@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26",
+ "mis_a_jour": "2026-12-27",
  "journal": {
   "2026-12-18": {
    "par_categorie": true,
@@ -1516,7 +1516,7 @@
    "decote": 36,
    "revente": 28500,
    "publiee": "2026-12-06",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "La grande routière du jour.",
    "averifier": "Le suivi Audi : le texte est générique.",
@@ -1551,7 +1551,7 @@
    "decote": 29,
    "revente": 25500,
    "publiee": "2026-12-06",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Premier propriétaire aux Émirats, inspection acceptée.",
    "averifier": "Deux portes repeintes, et le passé américain avec le VIN.",
@@ -1648,7 +1648,7 @@
    "decote": 23,
    "revente": 34500,
    "publiee": "2026-11-24",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Quatre roues motrices et très peu roulé pour une 2020.",
    "averifier": "Compte créé en 2026 : demande les papiers d'import et le VIN.",
@@ -1679,7 +1679,7 @@
    "decote": 34,
    "revente": 35500,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "V6 biturbo, sans accident, compte de 2013. La plus puissante des confortables, mais au-dessus de 50 000.",
    "averifier": "",
@@ -1710,7 +1710,7 @@
    "decote": 34,
    "revente": 36000,
    "publiee": "2026-12-05",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Une Classe E récente pour ce prix, au plafond du budget.",
    "averifier": "160 000 km et 3 photos seulement.",
@@ -1772,7 +1772,7 @@
    "decote": 44,
    "revente": 25000,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Finition haute, compte de 2015. Le plus de voiture récente pour le prix.",
    "averifier": "",
@@ -1865,7 +1865,7 @@
    "decote": 46,
    "revente": 24500,
    "publiee": "2026-11-27",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Finition la plus haute du modèle.",
    "averifier": "",
@@ -1927,7 +1927,7 @@
    "decote": 42,
    "revente": 23500,
    "publiee": "2026-12-05",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Compte de 2017, la moins chère des récentes.",
    "averifier": "",
@@ -1958,8 +1958,8 @@
    "decote": 44,
    "revente": 30500,
    "publiee": "2026-11-24",
-   "vue_le": "2026-12-25",
-   "expiree_le": null,
+   "vue_le": "2026-12-27",
+   "expiree_le": "2026-12-27",
    "pourquoi": "Première main, peinture d'origine, garantie annoncée jusqu'à 150 000 km. Au plafond, à négocier.",
    "averifier": "",
    "lien": "https://uae.dubizzle.com/motors/used-cars/gac/empow/2026/11/24/2024-gac-empow-gl-turbo-gcc-specs-2-336---2e4f6f7487b94a1eafbc04b07d777af2/"
@@ -1972,7 +1972,7 @@
    "modele": "mitsubishi-eclipse-cross",
    "nom": "Mitsubishi Eclipse Cross GLS",
    "annee": 2023,
-   "prix": 52000,
+   "prix": 50000,
    "prix_hist": [
     [
      "2026-12-18",
@@ -1985,6 +1985,10 @@
     [
      "2026-12-21",
      52000
+    ],
+    [
+     "2026-12-27",
+     50000
     ]
    ],
    "marche": 53527,
@@ -1994,10 +1998,10 @@
    "ville": "Dubaï",
    "vendeur": "solide",
    "photos": "non vues",
-   "decote": 30,
+   "decote": 27,
    "revente": 36500,
    "publiee": "2026-12-04",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Première main, sans accident, historique Mitsubishi complet. Au plafond, à négocier.",
    "averifier": "",
@@ -2059,7 +2063,7 @@
    "decote": 34,
    "revente": 29500,
    "publiee": "2026-11-30",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Révisions faites à temps.",
    "averifier": "Deux annonces actives, compte de 2025.",
@@ -2125,7 +2129,7 @@
    "decote": 47,
    "revente": 24000,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Un seul propriétaire, garantie annoncée jusqu'en 2029, révisée tous les 6 mois. Elle ne vaut le coup que négociée.",
    "averifier": "",
@@ -2156,7 +2160,7 @@
    "decote": 44,
    "revente": 30500,
    "publiee": "2026-12-16",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Roule sans borne, mais perd alors une partie de son intérêt.",
    "averifier": "",
@@ -2170,7 +2174,7 @@
    "modele": "baic-bj40",
    "nom": "BAIC BJ40 Plus",
    "annee": 2023,
-   "prix": 50000,
+   "prix": 47000,
    "prix_hist": [
     [
      "2026-12-18",
@@ -2179,6 +2183,10 @@
     [
      "2026-12-20",
      50000
+    ],
+    [
+     "2026-12-27",
+     47000
     ]
    ],
    "marche": null,
@@ -2188,10 +2196,10 @@
    "ville": "Dubaï",
    "vendeur": "probable",
    "photos": "non vues",
-   "decote": 39,
+   "decote": 35,
    "revente": 30500,
    "publiee": "2026-11-25",
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null,
    "pourquoi": "Un faux air de Wrangler, compte de 2018.",
    "averifier": "Kilométrage élevé pour une 2023.",
@@ -2225,7 +2233,7 @@
    "comparables": 12,
    "decote": 27,
    "revente": 34000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2256,7 +2264,7 @@
    "comparables": 7,
    "decote": 33,
    "revente": 21000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2287,7 +2295,7 @@
    "comparables": 8,
    "decote": 30,
    "revente": 33000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2349,7 +2357,7 @@
    "comparables": 8,
    "decote": 29,
    "revente": 36000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2411,8 +2419,8 @@
    "comparables": 8,
    "decote": 25,
    "revente": 26500,
-   "vue_le": "2026-12-25",
-   "expiree_le": null
+   "vue_le": "2026-12-27",
+   "expiree_le": "2026-12-27"
   },
   {
    "id": "189aa15b075b448794048352d727ace7",
@@ -2473,7 +2481,7 @@
    "comparables": 9,
    "decote": 31,
    "revente": 37500,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2535,7 +2543,7 @@
    "comparables": 7,
    "decote": 33,
    "revente": 30500,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2597,7 +2605,7 @@
    "comparables": 6,
    "decote": 34,
    "revente": 26000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2628,7 +2636,7 @@
    "comparables": 5,
    "decote": 32,
    "revente": 33000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2690,7 +2698,7 @@
    "comparables": 6,
    "decote": 37,
    "revente": 26500,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2721,7 +2729,7 @@
    "comparables": 6,
    "decote": 27,
    "revente": 31500,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2752,7 +2760,7 @@
    "comparables": 3,
    "decote": 27,
    "revente": 19000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2783,7 +2791,7 @@
    "comparables": 10,
    "decote": 35,
    "revente": 31000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2814,7 +2822,7 @@
    "comparables": 5,
    "decote": 30,
    "revente": 21000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2845,7 +2853,7 @@
    "comparables": 8,
    "decote": 27,
    "revente": 29500,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2856,7 +2864,7 @@
    "modele": "mercedes-gla",
    "nom": "Mercedes GLA 250 4MATIC",
    "annee": 2018,
-   "prix": 42500,
+   "prix": 39500,
    "km": 115000,
    "specs": "GCC",
    "ville": "Sharjah",
@@ -2874,13 +2882,17 @@
     [
      "2026-12-25",
      42500
+    ],
+    [
+     "2026-12-27",
+     39500
     ]
    ],
    "marche": 50266,
    "comparables": 4,
-   "decote": 27,
+   "decote": 22,
    "revente": 31000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -2946,7 +2958,7 @@
    "comparables": 4,
    "decote": 42,
    "revente": 28000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -3399,7 +3411,7 @@
    "modele": "mini-cooper",
    "nom": "MINI Cooper",
    "annee": 2019,
-   "prix": 40500,
+   "prix": 38500,
    "km": 82000,
    "specs": "GCC",
    "ville": "Dubaï",
@@ -3413,13 +3425,17 @@
     [
      "2026-12-21",
      40500
+    ],
+    [
+     "2026-12-27",
+     38500
     ]
    ],
    "marche": 40877,
    "comparables": 4,
-   "decote": 34,
+   "decote": 31,
    "revente": 26500,
-   "vue_le": "2026-12-24",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -3454,7 +3470,7 @@
    "comparables": 11,
    "decote": 28,
    "revente": 31000,
-   "vue_le": "2026-12-24",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -3485,7 +3501,7 @@
    "comparables": 6,
    "decote": 34,
    "revente": 31500,
-   "vue_le": "2026-12-24",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -3516,7 +3532,7 @@
    "comparables": 3,
    "decote": 36,
    "revente": 21500,
-   "vue_le": "2026-12-24",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -3547,7 +3563,7 @@
    "comparables": 12,
    "decote": 41,
    "revente": 18000,
-   "vue_le": "2026-12-24",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -3578,7 +3594,7 @@
    "comparables": 6,
    "decote": 35,
    "revente": 27000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
@@ -3609,8 +3625,8 @@
    "comparables": 5,
    "decote": 33,
    "revente": 28000,
-   "vue_le": "2026-12-25",
-   "expiree_le": null
+   "vue_le": "2026-12-27",
+   "expiree_le": "2026-12-27"
   },
   {
    "id": "972805e9404347b99f4626f81b9f616a",
@@ -3640,8 +3656,8 @@
    "comparables": 4,
    "decote": 42,
    "revente": 21500,
-   "vue_le": "2026-12-25",
-   "expiree_le": null
+   "vue_le": "2026-12-27",
+   "expiree_le": "2026-12-27"
   },
   {
    "id": "c863e196b490475484770e4ece12459f",
@@ -3702,7 +3718,7 @@
    "comparables": 5,
    "decote": 30,
    "revente": 34000,
-   "vue_le": "2026-12-24",
+   "vue_le": "2026-12-27",
    "expiree_le": null
   },
   {
