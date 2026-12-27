@@ -1,4 +1,13 @@
 {
+ "abarth-595": {
+  "marque": "Fiat",
+  "modele": "Abarth 595",
+  "entretien": 3400,
+  "solidite": 3.2,
+  "confiance": "moyenne",
+  "note": "Version sport : + 15 %",
+  "verifie_le": "2026-12-27"
+ },
  "alfa-romeo-giulia": {
   "marque": "Alfa Romeo",
   "modele": "Giulia Veloce",

@@ -278,6 +278,25 @@
      "raison": "Au-dessus du budget pour un petit 4x4 de 2019, annonce dans une zone de garages (Ras Al Khor)."
     }
    ]
+  },
+  "2026-12-27": {
+   "note": "Environ 42 annonces « Owner » de 15 000 à 55 000 AED publiées le 26 décembre sur les 6 premières pages, aucune encore le 27 au matin : une seule passe tous les critères. Aucune photo n'a pu être regardée : si tu vois un logo, un showroom ou un éclairage de studio, passe à la suivante.",
+   "ecartees": [
+    {
+     "nom": "Jeep Grand Cherokee S-Limited 2020 à 42 000 AED, 92 000 km",
+     "raison": "La plus tentante : V6, vendeur vérifié et franc. Mais importée du Canada, accident sur la suspension réparé, panneaux repeints et voiture modifiée (kit SRT, échappement, admission) : trop de risques pour la revente dans trois ans.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/jeep/grand-cherokee/2026/12/26/2020-jeep-grand-cherokee-s-limited-canadia-12-447---e3be518cd9154e2cb3b9c5bc07f35425/"
+    },
+    {
+     "nom": "Jeep Compass Limited 2019 à 45 000 AED, 75 000 km",
+     "raison": "Plus chère que des Compass de 2021 au même kilométrage, et texte générique.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/jeep/compass/2026/12/26/2019-jeep-compass-limited-gcc-specs-no-acc-2-025---fc2c88a763c549928681c5b929759c41/"
+    },
+    {
+     "nom": "Audi Q3 S line 2018 à 42 000 AED et Hyundai Sonata SEL 2020 à 37 000 AED",
+     "raison": "Pas de lien vers le profil pour l'Audi ; la Sonata est américaine, avec un texte façon catalogue et un prix sans avantage."
+    }
+   ]
   }
  },
  "offres": [
@@ -3812,6 +3831,37 @@
    "decote": 43,
    "revente": 27000,
    "vue_le": "2026-12-26",
+   "expiree_le": null
+  },
+  {
+   "id": "f95babd4fdac471bb343c5e9ff1eaf70",
+   "jour": "2026-12-27",
+   "rang": 1,
+   "cat": "Sport",
+   "modele": "abarth-595",
+   "nom": "Abarth 595 Competizione",
+   "annee": 2022,
+   "prix": 43000,
+   "km": 44845,
+   "specs": "GCC",
+   "ville": "Dubaï",
+   "vendeur": "solide",
+   "photos": "non vues",
+   "publiee": "2026-12-26",
+   "pourquoi": "Petite sportive italienne pleine de caractère, GCC, CarPlay, entretenue chez le concessionnaire et encore sous garantie constructeur selon l'annonce. La moins chère des sept 595 Competizione en vente : les autres de 2022 sont affichées de 52 500 à 59 000 AED avec un kilométrage proche. Compte vérifié.",
+   "averifier": "Le vendeur dit qu'elle a été repeinte par le propriétaire précédent : c'est sans doute la raison du prix. Demande pourquoi, fais vérifier la peinture et l'absence d'accident, et confirme la garantie auprès du concessionnaire.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/abarth/595/2026/12/26/abarth-595-competizione-2022-gcc-specs-2-897---f95babd4fdac471bb343c5e9ff1eaf70/",
+   "prix_hist": [
+    [
+     "2026-12-27",
+     43000
+    ]
+   ],
+   "marche": 55964,
+   "comparables": 5,
+   "decote": 20,
+   "revente": 34500,
+   "vue_le": "2026-12-27",
    "expiree_le": null
   }
  ]
