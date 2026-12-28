@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27",
+ "mis_a_jour": "2026-12-28",
  "journal": {
   "2026-12-18": {
    "par_categorie": true,
@@ -325,8 +325,8 @@
    "decote": 33,
    "revente": 22500,
    "publiee": "2026-12-14",
-   "vue_le": "2026-12-26",
-   "expiree_le": null,
+   "vue_le": "2026-12-28",
+   "expiree_le": "2026-12-28",
    "pourquoi": "Achetée neuve, une seule conductrice, compte de 2011.",
    "averifier": "L'annonce dit « No major accidents » : demande le détail.",
    "lien": "https://ajman.dubizzle.com/motors/used-cars/infiniti/qx30/2026/12/14/infiniti-qx30-2018-premium-gcc-specs-lady--14-183---a6015c760cbf485da401a24722446942/"
@@ -356,8 +356,8 @@
    "decote": 33,
    "revente": 35500,
    "publiee": "2026-12-12",
-   "vue_le": "2026-12-26",
-   "expiree_le": null,
+   "vue_le": "2026-12-28",
+   "expiree_le": "2026-12-28",
    "pourquoi": "La plus récente des SUV du jour et une Toyota, d'où l'exception au budget.",
    "averifier": "Prix très bas pour une 2023 : demande le rapport d'accident avant de bouger. L'annonce ne précise pas hybride ou essence.",
    "lien": "https://dubai.dubizzle.com/motors/used-cars/toyota/c-hr/2026/12/12/toyota-c-hr-2023-vx-gcc-specs-low-mileage-2-157---09cd85cf94ed48718613579b04269b8b/"
@@ -387,7 +387,7 @@
    "decote": 31,
    "revente": 34500,
    "publiee": "2026-11-11",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "V6, deuxième main, suivie en agence jusqu'à 50 000 km.",
    "averifier": "Les factures après 50 000 km.",
@@ -418,7 +418,7 @@
    "decote": 20,
    "revente": 31000,
    "publiee": "2026-10-11",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Premier propriétaire aux Émirats depuis 2021, numéro de châssis (VIN) fourni.",
    "averifier": "Accident aux États-Unis reconnu dans l'annonce : regarde le rapport du VIN et fais contrôler la carrosserie.",
@@ -453,7 +453,7 @@
    "decote": 3,
    "revente": 19500,
    "publiee": "2026-12-17",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Deuxième propriétaire depuis 2022, vrai 4x4, carnet disponible.",
    "averifier": "Les quatre portes ont été repeintes : demande pourquoi.",
@@ -519,7 +519,7 @@
    "decote": 30,
    "revente": 21000,
    "publiee": "2026-12-14",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Belle finition et prix bien placé pour une 2021.",
    "averifier": "L'historique d'entretien.",
@@ -612,7 +612,7 @@
    "decote": 38,
    "revente": 31000,
    "publiee": "2026-12-14",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Voiture Al-Futtaim, historique complet disponible, toit panoramique.",
    "averifier": "Prix annoncé ferme, alors qu'il est au-dessus du marché.",
@@ -643,7 +643,7 @@
    "decote": 30,
    "revente": 29500,
    "publiee": "2026-11-28",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "La plus récente des Infiniti du jour.",
    "averifier": "Son moteur 2.0 VC-Turbo a été rappelé aux États-Unis pour risque de casse : donne le VIN à Infiniti avant tout. Prochaine révision à 125 000 km.",
@@ -736,7 +736,7 @@
    "decote": 40,
    "revente": 25500,
    "publiee": "2026-12-16",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Historique Jaguar complet annoncé, compte de 2013. La marque décote plus vite que les autres.",
    "averifier": "",
@@ -771,7 +771,7 @@
    "decote": 38,
    "revente": 18000,
    "publiee": "2026-12-18",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Vendue pour cause de déménagement, historique, jamais accidentée ni repeinte selon l'annonce.",
    "averifier": "159 000 km : inspection indispensable.",
@@ -833,7 +833,7 @@
    "decote": 24,
    "revente": 24500,
    "publiee": "2026-12-06",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Quatre ans dans les mêmes mains, vendue faute de parking, inspection acceptée.",
    "averifier": "C'est une SXT, pas une SRT comme le dit le titre. L'annonce ne dit rien du passé canadien ni des accidents : demande le VIN.",
@@ -864,7 +864,7 @@
    "decote": 30,
    "revente": 28000,
    "publiee": "2026-12-16",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Un seul propriétaire depuis 2019, compte de 2011. À mon avis la plus simple à revendre des sportives.",
    "averifier": "",
@@ -899,7 +899,7 @@
    "decote": 26,
    "revente": 29000,
    "publiee": "2026-12-15",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "280 ch, quatre roues motrices, historique concession, sans accident, deux clés.",
    "averifier": "",
@@ -930,7 +930,7 @@
    "decote": 33,
    "revente": 31500,
    "publiee": "2026-12-11",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Carnet tamponné complet, quatre roues motrices.",
    "averifier": "L'annonce parle de pas d'accident « majeur » : demande lesquels.",
@@ -961,7 +961,7 @@
    "decote": 30,
    "revente": 34500,
    "publiee": "2026-12-08",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "V8 5,7 L en boîte manuelle, vidange tous les 5 000 km, échappement d'origine fourni avec le Borla.",
    "averifier": "Vient du Canada : demande le VIN et le rapport d'historique.",
@@ -1093,7 +1093,7 @@
    "decote": 24,
    "revente": 35500,
    "publiee": "2026-12-13",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "228 ch, entièrement d'origine, sans accident ni crédit. Annoncée négociable : vise sous 50 000.",
    "averifier": "",
@@ -1128,7 +1128,7 @@
    "decote": 28,
    "revente": 28000,
    "publiee": "2026-12-16",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "V6, et surtout GCC : presque toutes les autres Charger du budget viennent des États-Unis ou du Canada.",
    "averifier": "",
@@ -1159,7 +1159,7 @@
    "decote": 35,
    "revente": 35500,
    "publiee": "2026-12-08",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Deuxième main, sans accident, suivie chez Al Nabooda jusqu'à 87 000 km. Au plafond du budget, à négocier.",
    "averifier": "",
@@ -1190,7 +1190,7 @@
    "decote": 28,
    "revente": 31000,
    "publiee": "2026-12-12",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Kit ZL1, échappement Borla, prix négociable.",
    "averifier": "Le « clean title » annoncé, avec le VIN.",
@@ -1221,7 +1221,7 @@
    "decote": 30,
    "revente": 35000,
    "publiee": "2026-11-20",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "V8 5,7 L, compte de 2019.",
    "averifier": "Le passé américain, avec le VIN : le texte est générique.",
@@ -1252,7 +1252,7 @@
    "decote": 33,
    "revente": 37000,
    "publiee": "2026-11-18",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Vraie propulsion GCC, deux clés. Au plafond du budget et en ligne depuis un mois, donc à négocier.",
    "averifier": "",
@@ -1283,8 +1283,8 @@
    "decote": 34,
    "revente": 33000,
    "publiee": "2026-11-26",
-   "vue_le": "2026-12-26",
-   "expiree_le": null,
+   "vue_le": "2026-12-28",
+   "expiree_le": "2026-12-28",
    "pourquoi": "Presque neuve, un seul conducteur, finition haute, sans accident, garantie indiquée.",
    "averifier": "",
    "lien": "https://uae.dubizzle.com/motors/used-cars/hyundai/sonata/2026/11/25/17234km-brand-new-hybrid-gcc-hyndai-sonata-2-433---0736f477435744cda570cae6a99824f9/"
@@ -1376,7 +1376,7 @@
    "decote": 29,
    "revente": 20500,
    "publiee": "2026-12-17",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Compte de 2012. Petit moteur : confortable, pas sportive.",
    "averifier": "",
@@ -1421,11 +1421,15 @@
    "modele": "mazda-6",
    "nom": "Mazda 6 S Grade",
    "annee": 2023,
-   "prix": 55000,
+   "prix": 52000,
    "prix_hist": [
     [
      "2026-12-18",
      55000
+    ],
+    [
+     "2026-12-28",
+     52000
     ]
    ],
    "marche": 53160,
@@ -1435,10 +1439,10 @@
    "ville": "Dubaï",
    "vendeur": "solide",
    "photos": "non vues",
-   "decote": 34,
+   "decote": 30,
    "revente": 36500,
    "publiee": "2026-12-12",
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null,
    "pourquoi": "Achetée chez Al-Futtaim, à son nom, sans accident, assurée jusqu'en juin 2027. Au plafond du budget pour un kilométrage élevé.",
    "averifier": "",
@@ -3008,7 +3012,7 @@
    "comparables": 8,
    "decote": 29,
    "revente": 26000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3019,7 +3023,7 @@
    "modele": "volkswagen-teramont",
    "nom": "Volkswagen Atlas SEL",
    "annee": 2021,
-   "prix": 44300,
+   "prix": 39999,
    "km": 78000,
    "specs": "US",
    "ville": "Dubaï",
@@ -3033,13 +3037,17 @@
     [
      "2026-12-20",
      44300
+    ],
+    [
+     "2026-12-28",
+     39999
     ]
    ],
    "marche": 51056,
    "comparables": 7,
-   "decote": 29,
+   "decote": 21,
    "revente": 31500,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3074,7 +3082,7 @@
    "comparables": 1,
    "decote": 33,
    "revente": 17500,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3105,7 +3113,7 @@
    "comparables": 6,
    "decote": 34,
    "revente": 33000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3136,7 +3144,7 @@
    "comparables": 9,
    "decote": 27,
    "revente": 27000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3167,7 +3175,7 @@
    "comparables": 0,
    "decote": 30,
    "revente": 34000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3198,7 +3206,7 @@
    "comparables": 13,
    "decote": 41,
    "revente": 28000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3229,7 +3237,7 @@
    "comparables": 7,
    "decote": 34,
    "revente": 27000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3291,7 +3299,7 @@
    "comparables": 7,
    "decote": 31,
    "revente": 33000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3322,7 +3330,7 @@
    "comparables": 4,
    "decote": 26,
    "revente": 39500,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3388,8 +3396,8 @@
    "comparables": 10,
    "decote": 32,
    "revente": 36000,
-   "vue_le": "2026-12-26",
-   "expiree_le": null
+   "vue_le": "2026-12-28",
+   "expiree_le": "2026-12-28"
   },
   {
    "id": "1a6ffe8107a54ea1abaa7ad715f354c0",
@@ -3419,7 +3427,7 @@
    "comparables": 6,
    "decote": 32,
    "revente": 33500,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3706,7 +3714,7 @@
    "comparables": 5,
    "decote": 32,
    "revente": 24500,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3768,7 +3776,7 @@
    "comparables": 5,
    "decote": 40,
    "revente": 25000,
-   "vue_le": "2026-12-25",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3799,7 +3807,7 @@
    "comparables": 5,
    "decote": 17,
    "revente": 35500,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
@@ -3830,7 +3838,7 @@
    "comparables": 5,
    "decote": 43,
    "revente": 27000,
-   "vue_le": "2026-12-26",
+   "vue_le": "2026-12-28",
    "expiree_le": null
   },
   {
