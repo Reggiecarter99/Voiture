@@ -321,6 +321,20 @@
      "raison": "Américaine, et le texte est une liste d'options façon catalogue."
     }
    ]
+  },
+  "2026-12-29": {
+   "note": "Environ 30 annonces « Owner » de 15 000 à 55 000 AED publiées le 28 décembre sur les 6 premières pages, aucune encore le 29 au matin : une seule passe tous les critères. Les autres sont surtout des utilitaires, des petites voitures basiques ou très kilométrées. Aucune photo n'a pu être regardée : si tu vois un logo, un showroom ou un éclairage de studio, passe à la suivante.",
+   "ecartees": [
+    {
+     "nom": "MG HS 30T 2019 à 43 000 AED, 18 543 km",
+     "raison": "La plus tentante : très peu roulée, première main. Mais 43 000 est cher pour une MG de 2019, au prix d'une MG HS de 2022, et le texte est générique.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/mg/hs/2026/12/28/2019-mg-hs-30t-gcc-specs-well-maintained-l-2-374---78fbae857fa14b7bbd2db75c18f2592b/"
+    },
+    {
+     "nom": "Honda Accord LX 2021 à 42 000 AED, 84 000 km",
+     "raison": "Américaine et plus chère qu'une Accord LX 2021 américaine déjà proposée (40 000 AED, 70 000 km)."
+    }
+   ]
   }
  },
  "offres": [
@@ -3897,6 +3911,37 @@
    "comparables": 5,
    "decote": 20,
    "revente": 34500,
+   "vue_le": "2026-12-29",
+   "expiree_le": null
+  },
+  {
+   "id": "e42f77e418ea49b4b298fc14daad2b29",
+   "jour": "2026-12-29",
+   "rang": 1,
+   "cat": "Sport",
+   "modele": "gac-empow",
+   "nom": "GAC Empow GL Sport",
+   "annee": 2024,
+   "prix": 49000,
+   "km": 27000,
+   "specs": "GCC",
+   "ville": "Dubaï",
+   "vendeur": "solide",
+   "photos": "non vues",
+   "publiee": "2026-12-28",
+   "pourquoi": "Berline sportive récente, 1.5 turbo, vert olive mat, sièges ventilés, toit ouvrant, régulateur adaptatif, CarPlay. Première main, achetée chez Al-Futtaim, deux clés et sans accident selon l'annonce. Compte vérifié. Environ 10 % sous les autres Empow GL de 2024, affichées de 52 000 à 59 000 AED avec deux fois plus de kilomètres.",
+   "averifier": "Marque chinoise : la revente dans trois ans sera plus faible qu'une japonaise. Demande le carnet d'entretien Al-Futtaim et vérifie la garantie constructeur restante.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/gac/empow/2026/12/28/gac-empow-gl-2024-gcc-27000-km-only-2-041---e42f77e418ea49b4b298fc14daad2b29/",
+   "prix_hist": [
+    [
+     "2026-12-29",
+     49000
+    ]
+   ],
+   "marche": 54464,
+   "comparables": 5,
+   "decote": 41,
+   "revente": 29000,
    "vue_le": "2026-12-29",
    "expiree_le": null
   }
