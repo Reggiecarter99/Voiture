@@ -354,6 +354,21 @@
      "raison": "Pas de lien vers le profil du vendeur, texte générique."
     }
    ]
+  },
+  "2026-12-31": {
+   "note": "Environ 42 annonces « Owner » de 15 000 à 55 000 AED publiées le 30 décembre et aucune le 31, sur les 6 premières pages : une seule retenue. Surtout des taxis, des voitures basiques et des comptes sans profil.",
+   "ecartees": [
+    {
+     "nom": "Dodge Challenger R/T 2022 à 38 000 AED, 45 000 km",
+     "raison": "La plus tentante : V8 de 2022 à un prix très bas. Mais canadienne, visible chez Emirates Auction, et un long texte type catalogue qui hésite sur l'équipement (« likely equipped ») : pas l'annonce d'un particulier qui connaît sa voiture.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/dodge/challenger/2026/12/30/2022-dodge-challenger-rt-clean-title-carfa-2-376---caa2b6f709334a088d6f19791082c654/"
+    },
+    {
+     "nom": "Alfa Romeo Giulietta Veloce 2021 à 38 000 AED, 60 000 km",
+     "raison": "Vendeur sérieux avec factures, mais joint de culasse refait à 60 000 km, prix identique aux autres Giulietta Veloce 2021 (37 900 AED) et modèle arrêté qui se revend mal.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/alfa-romeo/giulietta/2026/12/30/2021-alfa-romeo-giulietta-veloce-gcc-specs-2-628---5293cab8e43c41e299c9b2a0da3c7ffa/"
+    }
+   ]
   }
  },
  "offres": [
@@ -3981,6 +3996,37 @@
    "comparables": 5,
    "decote": 41,
    "revente": 29000,
+   "vue_le": "2026-12-31",
+   "expiree_le": null
+  },
+  {
+   "id": "041ce4cdb2384f8cbb28cb0133b84721",
+   "jour": "2026-12-31",
+   "rang": 1,
+   "cat": "SUV",
+   "modele": "hyundai-tucson",
+   "nom": "Hyundai Tucson Blue Hybrid AWD",
+   "annee": 2022,
+   "prix": 48000,
+   "km": 44000,
+   "specs": "US",
+   "ville": "Dubai",
+   "vendeur": "probable",
+   "photos": "non vues",
+   "publiee": "2026-12-30",
+   "pourquoi": "SUV hybride à quatre roues motrices, CarPlay, 44 000 km. Environ 27 % sous les Tucson GCC 2022-2023 affichées de 60 000 à 70 000 AED, et au prix des Tucson SEL américaines à essence.",
+   "averifier": "Américaine : demande le VIN et le rapport d'historique (accident, inondation), et vérifie le rappel ABS. Texte générique : demande les factures d'entretien. La garantie de la batterie hybride ne suit pas aux Émirats.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/hyundai/tucson/2026/12/30/2022-hyundai-tucson-blue-hybrid-16-l-awd-u-2-265---041ce4cdb2384f8cbb28cb0133b84721/",
+   "prix_hist": [
+    [
+     "2026-12-31",
+     48000
+    ]
+   ],
+   "marche": 54179,
+   "comparables": 6,
+   "decote": 30,
+   "revente": 33500,
    "vue_le": "2026-12-31",
    "expiree_le": null
   }
