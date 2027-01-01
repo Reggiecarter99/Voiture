@@ -494,6 +494,15 @@
   "note": "",
   "verifie_le": "2026-12-19"
  },
+ "mazda-cx-9": {
+  "marque": "Mazda",
+  "modele": "CX-9",
+  "entretien": 2500,
+  "solidite": 3.9,
+  "confiance": "bonne",
+  "note": "",
+  "verifie_le": "2027-01-01"
+ },
  "mercedes-classe-a": {
   "marque": "Mercedes",
   "modele": "Classe A",

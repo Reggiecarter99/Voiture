@@ -369,6 +369,26 @@
      "lien": "https://uae.dubizzle.com/motors/used-cars/alfa-romeo/giulietta/2026/12/30/2021-alfa-romeo-giulietta-veloce-gcc-specs-2-628---5293cab8e43c41e299c9b2a0da3c7ffa/"
     }
    ]
+  },
+  "2027-01-01": {
+   "note": "Environ 30 annonces « Owner » de 15 000 à 55 000 AED publiées le 31 décembre et le 1er janvier, sur les 4 premières pages (les pages 5 et 6 n'en ont plus) : une seule retenue. Surtout des taxis, des voitures basiques et des comptes sans profil.",
+   "ecartees": [
+    {
+     "nom": "Audi Q3 35 TFSI Advanced 2018 à 39 000 AED, 85 769 km",
+     "raison": "La plus tentante : GCC, première main, historique d'entretien, vendeur vérifié. Mais au prix du marché, et une autre Q3 GCC 2018 avec 78 000 km est affichée 29 000 AED : pas une affaire pour une Audi de 2018.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/audi/q3/2026/12/31/audi-q3-2018-35-tfsi-advanced-gcc-specs-3-281---0a6b0aa0bb01477aa56cc188fdaabc13/"
+    },
+    {
+     "nom": "Infiniti Q50 Sport 2020 à 48 000 AED, 109 000 km",
+     "raison": "Pas de lien « View Profile » dans l'encadré du vendeur.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/infiniti/q50/2026/12/31/gcc-infiniti-q50-twin-turbo-2020-top-optio-2-316---5ee576f8fb154f1f9fa40be2a6d234d2/"
+    },
+    {
+     "nom": "Jeep Grand Cherokee Limited Plus 2018 à 49 000 AED, 88 000 km",
+     "raison": "Pas de lien « View Profile » dans l'encadré du vendeur.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/jeep/grand-cherokee/2026/12/31/2018-jeep-grand-cherokee-limited-plus-blue-2-029---59845205eba04211863af5b2df1b73b7/"
+    }
+   ]
   }
  },
  "offres": [
@@ -4032,6 +4052,37 @@
    "decote": 30,
    "revente": 33500,
    "vue_le": "2026-12-31",
+   "expiree_le": null
+  },
+  {
+   "id": "45a1161ba6074561b05665e901c7b5ff",
+   "jour": "2027-01-01",
+   "rang": 1,
+   "cat": "SUV",
+   "modele": "mazda-cx-9",
+   "nom": "Mazda CX-9 Sport",
+   "annee": 2018,
+   "prix": 43500,
+   "km": 98000,
+   "specs": "GCC",
+   "ville": "Dubai",
+   "vendeur": "probable",
+   "photos": "non vues",
+   "publiee": "2026-12-31",
+   "pourquoi": "Grand SUV 7 places, 2.5 turbo, GCC, 98 000 km. Moins cher et moins kilométré que les autres CX-9 2018 GCC : 43 000 AED avec 154 000 km, 48 000 AED avec 139 900 km.",
+   "averifier": "Texte générique : demande les factures d'entretien, l'historique d'accident et la carte grise à son nom. CarPlay non confirmé sur l'annonce : vérifie l'écran.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/mazda/cx-9/2026/12/31/mazda-cx-9-2018-sport-gcc-specs-2-994---45a1161ba6074561b05665e901c7b5ff/",
+   "prix_hist": [
+    [
+     "2027-01-01",
+     43500
+    ]
+   ],
+   "marche": 51575,
+   "comparables": 3,
+   "decote": 26,
+   "revente": 32000,
+   "vue_le": "2027-01-01",
    "expiree_le": null
   }
  ]
