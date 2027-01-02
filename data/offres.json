@@ -389,6 +389,36 @@
      "lien": "https://uae.dubizzle.com/motors/used-cars/jeep/grand-cherokee/2026/12/31/2018-jeep-grand-cherokee-limited-plus-blue-2-029---59845205eba04211863af5b2df1b73b7/"
     }
    ]
+  },
+  "2027-01-02": {
+   "note": "Environ 30 annonces « Owner » de 15 000 à 55 000 AED publiées le 1er et le 2 janvier, sur les 4 premières pages (les pages 5 et 6 n'en ont plus) : une seule retenue. Surtout des taxis, des voitures basiques, des utilitaires et des comptes sans profil.",
+   "ecartees": [
+    {
+     "nom": "Lincoln Corsair Premier 2020 à 53 000 AED, 99 800 km",
+     "raison": "La plus tentante : GCC, première main, entretien chez le concessionnaire, pneus neufs. Mais au-dessus du budget, et une Corsair GCC 2020 avec 67 000 km est affichée 40 000 AED : elle ne vaut pas les 55 000 AED de marge.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/lincoln/corsair/2027/01/01/2020-lincoln-corsair-gcc-1-owner-100-free--12-004---a175220e5cf141f5b96d39e8fc1325ba/"
+    },
+    {
+     "nom": "Jeep Cherokee Sport 2020 à 40 000 AED, 95 000 km",
+     "raison": "Finition de base, texte de trois lignes, et une seule autre Cherokee récente en vente pour comparer le prix.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/jeep/cherokee/2027/01/01/jeep-cherokee-sport-2020-gcc-specs-3-510---df06e0d780794c37842e1bc19fe0a476/"
+    },
+    {
+     "nom": "Infiniti QX60 Luxury 2019 à 44 999 AED, 117 000 km",
+     "raison": "Pas de lien « View Profile » dans l'encadré du vendeur.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/infiniti/qx60/2027/01/01/2019-infiniti-qx60-luxury-gcc-specs-in-exc-2-169---5e211b0fcc2d422eb40541d7f794dad0/"
+    },
+    {
+     "nom": "BMW 330i 2019 à 54 000 AED, 103 000 km",
+     "raison": "Américaine, au-dessus du budget, et une seule ligne de texte sans aucun historique.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/bmw/3-series/2027/01/01/bmw-330i-m-kit-2-992---2b34897d7a7d4c8ca7ae929fc91b0f0e/"
+    },
+    {
+     "nom": "Tesla Model S Plaid 2021 à 45 000 AED",
+     "raison": "Voiture qui ne roule pas, vendue pour pièces selon le texte.",
+     "lien": "https://uae.dubizzle.com/motors/used-cars/tesla/model-s/2027/01/01/2021-tesla-model-s-plaid-american-specs-2-097---a198a943597941a99435434927aa4a95/"
+    }
+   ]
   }
  },
  "offres": [
@@ -4087,6 +4117,37 @@
    "decote": 26,
    "revente": 32000,
    "vue_le": "2027-01-01",
+   "expiree_le": null
+  },
+  {
+   "id": "6bee3d9aa8c042ec9a16ad34171c56df",
+   "jour": "2027-01-02",
+   "rang": 1,
+   "cat": "SUV",
+   "modele": "jaguar-e-pace",
+   "nom": "Jaguar E-Pace P200 AWD",
+   "annee": 2019,
+   "prix": 46000,
+   "km": 97300,
+   "specs": "GCC",
+   "ville": "Dubai",
+   "vendeur": "solide",
+   "photos": "non vues",
+   "publiee": "2027-01-01",
+   "pourquoi": "SUV compact chic à quatre roues motrices, CarPlay, GCC, première main, sans accident, historique complet et contrat d'entretien Al Tayer jusqu'en 2028 ou 128 000 km. Les E-Pace 2019 GCC de particuliers sont à 39 000 et 42 000 AED avec 115 000 à 140 000 km ; les revendeurs en demandent 55 000.",
+   "averifier": "Demande le contrat d'entretien Al Tayer et sa date de fin, les factures et la carte grise à son nom. Le texte dit 97 385 km, l'annonce 97 300.",
+   "lien": "https://uae.dubizzle.com/motors/used-cars/jaguar/e-pace/2027/01/01/2019-jaguar-e-pace-p200-awd-gcc-specs-with-2-168---6bee3d9aa8c042ec9a16ad34171c56df/",
+   "prix_hist": [
+    [
+     "2027-01-02",
+     46000
+    ]
+   ],
+   "marche": 46710,
+   "comparables": 4,
+   "decote": 39,
+   "revente": 28000,
+   "vue_le": "2027-01-02",
    "expiree_le": null
   }
  ]
